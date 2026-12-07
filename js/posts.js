@@ -41,6 +41,306 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "christmas-cake-nutrition-label",
+    title: "크리스마스 케이크 칼로리·당류, 한 조각 영양성분표로 계산하는 법 (생크림·초코)",
+    summary:
+      "케이크를 미리 예약하는 직장인이 영양성분표로 한 조각 열량·당류를 계산하는 순서와 케이크 종류별로 먼저 볼 칸을 정리했어요.",
+    category: "food",
+    date: "2026-12-07",
+    url: "/posts/christmas-cake-nutrition-label.html",
+    image: "/img/christmas-cake-nutrition-label-1.jpg",
+  },
+  {
+    id: "christmas-tree-allergy",
+    title: "크리스마스 트리 알레르기 줄이는 법 (생나무 곰팡이·장식 먼지 체크리스트)",
+    summary:
+      "트리 알레르기는 나무보다 곰팡이와 먼지 탓인 경우가 많아요. 비염 아이를 키우는 아빠가 생나무·조화 트리 관리법을 체크리스트로 정리했습니다.",
+    category: "info",
+    date: "2026-12-07",
+    url: "/posts/christmas-tree-allergy.html",
+    image: "/img/christmas-tree-allergy-1.jpg",
+  },
+  {
+    id: "leg-stretch-before-long-walk",
+    title: "크리스마스 마켓 가기 전 5분 하체 스트레칭 (오래 걷고 서 있는 날)",
+    summary:
+      "오래 걷는 날 나가기 전엔 움직이며 데우는 5분 동작, 다녀와선 30초 스트레칭. 주말마다 마켓 다니는 커플의 하체 루틴입니다.",
+    category: "exercise",
+    date: "2026-12-07",
+    url: "/posts/leg-stretch-before-long-walk.html",
+    image: "/img/leg-stretch-before-long-walk-1.jpg",
+  },
+  {
+    id: "frostbite-chilblains-first-aid",
+    title: "동상과 동창 구별법, 겨울 산행·캠핑에서 손발이 얼었을 때 응급 처치",
+    summary:
+      "겨울 산행·캠핑 동호회에서 실제로 쓰는 기준으로 동상과 동창의 차이, 손발이 얼었을 때 처치 순서를 정리했습니다.",
+    category: "disease",
+    date: "2026-12-07",
+    url: "/posts/frostbite-chilblains-first-aid.html",
+    image: "/img/frostbite-chilblains-first-aid-1.jpg",
+  },
+  {
+    id: "water-weight-after-binge",
+    title: "폭식 다음 날 체중 2kg 증가, 지방일까 수분일까 (연휴 뒤 3일 관리법)",
+    summary:
+      "체중계 숫자에 예민한 직장인이 폭식 다음 날 늘어난 2kg의 정체를 따져 보고, 연휴 뒤 3일 동안 지킨 식사·물·걷기 순서와 병원에 가야 할 붓기 신호를 정리했습니다.",
+    category: "diet",
+    date: "2026-12-07",
+    url: "/posts/water-weight-after-binge.html",
+    image: "/img/water-weight-after-binge-1.jpg",
+  },
+  {
+    id: "christmas-lights-fire-safety",
+    title: "트리 전구 화재 예방 체크리스트: 멀티탭 용량·전선 발열 점검법",
+    summary:
+      "해마다 큰 트리를 꾸미는 집에서 쓰는 전구·멀티탭 점검 체크리스트. 용량 계산법과 전선 관리, 끄는 습관까지 담았어요.",
+    category: "life",
+    date: "2026-12-07",
+    url: "/posts/christmas-lights-fire-safety.html",
+    image: "/img/christmas-lights-fire-safety-1.jpg",
+  },
+  {
+    id: "strawberry-cream-cake-storage",
+    title: "딸기 생크림 케이크 보관법, 냉장 며칠까지 괜찮을까 (남은 케이크·딸기 세척)",
+    summary:
+      "해마다 케이크를 반쯤 남기는 네 식구 엄마가 받은 날·다음 날·셋째 날에 하는 보관 순서와 딸기 세척법을 적었어요.",
+    category: "food",
+    date: "2026-12-07",
+    url: "/posts/strawberry-cream-cake-storage.html",
+    image: "/img/strawberry-cream-cake-storage-1.jpg",
+  },
+  {
+    id: "holiday-open-hospital-pharmacy",
+    title: "크리스마스 연휴 문 연 병원·약국 찾는 법 (응급의료포털·휴일지킴이약국)",
+    summary:
+      "연휴 밤 아이 열 때문에 헤매 본 엄마가 정리한 문 연 병원·약국 찾는 순서. 119가 먼저인 신호부터 약만 필요할 때까지 단계별로 담았어요.",
+    category: "info",
+    date: "2026-12-07",
+    url: "/posts/holiday-open-hospital-pharmacy.html",
+    image: "/img/holiday-open-hospital-pharmacy-1.jpg",
+  },
+  {
+    id: "icy-road-walking-balance",
+    title: "빙판길 안 넘어지게 걷는 법과 집에서 하는 균형 운동 3가지",
+    summary:
+      "보폭 줄이기, 주머니에서 손 빼기, 펭귄 걸음. 출근길에 넘어져 본 직장인이 정리한 빙판길 체크리스트와 집에서 하는 균형 운동 3가지.",
+    category: "exercise",
+    date: "2026-12-07",
+    url: "/posts/icy-road-walking-balance.html",
+    image: "/img/icy-road-walking-balance-1.jpg",
+  },
+  {
+    id: "chest-pain-after-overeating",
+    title: "과식 뒤 가슴 통증, 체한 걸까 심장일까 (119 불러야 할 신호)",
+    summary:
+      "체한 것 같은 가슴 통증이 심장 신호일 수 있는 경우와 119를 불러야 하는 기준을, 아버지를 모시는 딸의 경험으로 정리했습니다.",
+    category: "disease",
+    date: "2026-12-07",
+    url: "/posts/chest-pain-after-overeating.html",
+    image: "/img/chest-pain-after-overeating-1.jpg",
+  },
+  {
+    id: "buffet-plate-order",
+    title: "뷔페 덜 먹는 접시 순서, 연말 호텔 뷔페 1~4접시 담는 법",
+    summary:
+      "가족 행사로 뷔페를 자주 가는 40대가 정착한 접시 순서. 한 바퀴 둘러보기부터 1~4접시 담는 법, 디저트 고르는 요령, 위생 체크를 표로 정리했습니다.",
+    category: "diet",
+    date: "2026-12-07",
+    url: "/posts/buffet-plate-order.html",
+    image: "/img/buffet-plate-order-1.jpg",
+  },
+  {
+    id: "christmas-market-winter-outfit",
+    title: "크리스마스 마켓 옷차림 준비물 체크리스트: 겹쳐 입기·발 시림 줄이는 법",
+    summary:
+      "지방 크리스마스 마켓에서 발 시려 고생한 뒤 다시 짠 방한 옷차림과 준비물 체크리스트예요. 3겹 입기와 신발·양말 고르는 법을 담았어요.",
+    category: "life",
+    date: "2026-12-07",
+    url: "/posts/christmas-market-winter-outfit.html",
+    image: "/img/christmas-market-winter-outfit-1.jpg",
+  },
+  {
+    id: "mulled-wine-alcohol",
+    title: "뱅쇼 알코올, 끓이면 다 날아갈까? 아이·운전 전에 마시면 안 되는 이유",
+    summary:
+      "연말 모임마다 뱅쇼를 끓이는 30대가 끓이는 시간별로 남는 알코올과, 아이·운전자·임신부를 위해 냄비를 따로 쓰는 이유를 정리했어요.",
+    category: "food",
+    date: "2026-12-07",
+    url: "/posts/mulled-wine-alcohol.html",
+    image: "/img/mulled-wine-alcohol-1.jpg",
+  },
+  {
+    id: "toy-safety-button-battery",
+    title: "아이 장난감 선물 안전 확인법 (KC마크·단추형 건전지·자석 체크리스트)",
+    summary:
+      "조카 선물을 고르며 만든 장난감 안전 체크리스트. KC마크 조회, 단추형 건전지 덮개, 자석 장난감, 삼켰을 때 대처까지 담았어요.",
+    category: "info",
+    date: "2026-12-07",
+    url: "/posts/toy-safety-button-battery.html",
+    image: "/img/toy-safety-button-battery-1.jpg",
+  },
+  {
+    id: "holiday-home-workout-20min",
+    title: "연휴 집콕 홈트 20분 루틴 (층간소음 없는 맨몸 운동 시간표)",
+    summary:
+      "점프 없이 스쿼트·벽 팔굽혀펴기·엉덩이 들기·플랭크를 3바퀴. 연휴에 헬스장이 쉬어 집에서 운동한 사람의 20분 시간표입니다.",
+    category: "exercise",
+    date: "2026-12-07",
+    url: "/posts/holiday-home-workout-20min.html",
+    image: "/img/holiday-home-workout-20min-1.jpg",
+  },
+  {
+    id: "holiday-heart-syndrome",
+    title: "홀리데이 하트 증후군, 연말 과음 뒤 가슴 두근거림이 위험한 경우",
+    summary:
+      "회식 다음 날 두근거림이 숙취인지 부정맥 신호인지, 영업직 40대가 겪은 일과 함께 응급 신호와 진료 시점을 문답으로 정리했습니다.",
+    category: "disease",
+    date: "2026-12-07",
+    url: "/posts/holiday-heart-syndrome.html",
+    image: "/img/holiday-heart-syndrome-1.jpg",
+  },
+  {
+    id: "lighter-christmas-party-menu",
+    title: "크리스마스 홈파티 열량 줄이는 대체 재료 (생크림 대신 그릭요거트)",
+    summary:
+      "첫 홈파티를 연 신혼부부가 생크림·마요네즈·기름을 절반만 바꿔 본 기록. 원래 재료와 대체 재료의 열량 비교표, 메뉴별 요령, 상차림 안전 수칙을 정리했습니다.",
+    category: "diet",
+    date: "2026-12-07",
+    url: "/posts/lighter-christmas-party-menu.html",
+    image: "/img/lighter-christmas-party-menu-1.jpg",
+  },
+  {
+    id: "holiday-leftovers-storage",
+    title: "남은 파티 음식 보관 기간 표: 냉장 며칠·냉동 몇 달, 다시 데우는 법",
+    summary:
+      "파티 다음 날 냉장고 앞에서 고민될 때 보는 음식별 냉장·냉동 보관 기간 표와 다시 데우는 요령, 버려야 할 기준이에요.",
+    category: "life",
+    date: "2026-12-07",
+    url: "/posts/holiday-leftovers-storage.html",
+    image: "/img/holiday-leftovers-storage-1.jpg",
+  },
+  {
+    id: "stollen-panettone-portion",
+    title: "슈톨렌·파네토네 한 조각 적당한 양과 보관법 (두께 대신 무게로 보기)",
+    summary:
+      "홈베이킹 5년 차가 슈톨렌과 파네토네의 차이, 한 조각을 무게로 가늠하는 법, 빵별로 다른 보관 요령을 정리했어요.",
+    category: "food",
+    date: "2026-12-07",
+    url: "/posts/stollen-panettone-portion.html",
+    image: "/img/stollen-panettone-portion-1.jpg",
+  },
+  {
+    id: "food-allergen-label-check",
+    title: "알레르기 유발물질 표시 읽는 법, 케이크·과자 22종 확인표 (아이 파티 간식)",
+    summary:
+      "어린이집 파티 간식 담당이 정리한 알레르기 표시 읽는 법. 표시 대상 22종 표와 포장 없는 케이크 확인 요령, 응급 신호까지 담았어요.",
+    category: "info",
+    date: "2026-12-07",
+    url: "/posts/food-allergen-label-check.html",
+    image: "/img/food-allergen-label-check-1.jpg",
+  },
+  {
+    id: "gaming-thumb-wrist-stretch",
+    title: "게임기 오래 잡은 날 엄지·손목 스트레칭 (쉬는 간격까지)",
+    summary:
+      "1시간마다 손 놓기, 2시간마다 일어나기. 새 게임기를 선물 받고 엄지가 시큰했던 30대의 쉬는 간격과 5단계 손 스트레칭.",
+    category: "exercise",
+    date: "2026-12-07",
+    url: "/posts/gaming-thumb-wrist-stretch.html",
+    image: "/img/gaming-thumb-wrist-stretch-1.jpg",
+  },
+  {
+    id: "vasovagal-syncope-standing",
+    title: "오래 서 있다 핑 도는 어지럼, 미주신경성 실신 전조와 대처 (줄 서기·공연장)",
+    summary:
+      "크리스마스 마켓 줄에서 쓰러질 뻔한 20대의 경험으로, 미주신경성 실신 전조 신호와 쓰러지기 전 1분 대처를 단계별로 정리했습니다.",
+    category: "disease",
+    date: "2026-12-07",
+    url: "/posts/vasovagal-syncope-standing.html",
+    image: "/img/vasovagal-syncope-standing-1.jpg",
+  },
+  {
+    id: "homemade-low-sodium-sauce",
+    title: "저염 스테이크 소스·파스타 소스 만들기 (자취생 1인분 배합표)",
+    summary:
+      "1인 가구 자취생이 시판 소스 대신 정착한 저염 소스 배합. 스테이크·토마토·오일·요거트 소스 1인분 배합표와 라벨 읽는 법, 보관 주의점을 담았습니다.",
+    category: "diet",
+    date: "2026-12-07",
+    url: "/posts/homemade-low-sodium-sauce.html",
+    image: "/img/homemade-low-sodium-sauce-1.jpg",
+  },
+  {
+    id: "gift-wrapping-recycling",
+    title: "선물 포장재 분리배출 표: 반짝이 포장지·리본·아이스팩·스티로폼 버리는 법",
+    summary:
+      "크리스마스 다음 날 쌓인 포장지·리본·아이스팩·스티로폼을 품목별로 어디에 버리는지 표로 정리했어요. 분리수거 당번의 실전 기록이에요.",
+    category: "life",
+    date: "2026-12-07",
+    url: "/posts/gift-wrapping-recycling.html",
+    image: "/img/gift-wrapping-recycling-1.jpg",
+  },
+  {
+    id: "steak-doneness-safe-thawing",
+    title: "스테이크 굽기 정도별 속 온도와 냉동 소고기 안전 해동법 (처음 굽는 사람용)",
+    summary:
+      "자취 7년 차가 처음 스테이크를 구우며 정리한 냉동 소고기 해동 순서, 굽기 정도별 속 온도표, 레스팅과 남은 고기 정리법이에요.",
+    category: "food",
+    date: "2026-12-07",
+    url: "/posts/steak-doneness-safe-thawing.html",
+    image: "/img/steak-doneness-safe-thawing-1.jpg",
+  },
+  {
+    id: "smartwatch-health-features",
+    title: "스마트워치 건강 기능 활용법, 부모님 심박·수면·심전도 볼 때 주의할 점",
+    summary:
+      "부모님께 워치를 선물한 아들이 받은 질문들. 심박·수면·심전도 기능을 어디까지 믿을지, 처음 설정과 알림 대처를 FAQ로 묶었어요.",
+    category: "info",
+    date: "2026-12-07",
+    url: "/posts/smartwatch-health-features.html",
+    image: "/img/smartwatch-health-features-1.jpg",
+  },
+  {
+    id: "after-long-sitting-hip-stretch",
+    title: "허리·골반 스트레칭, 공연·영화 2시간 관람 뒤 푸는 5단계 (로비·집)",
+    summary:
+      "인터미션엔 일어나 걷고, 로비에서 2가지, 집에서 3가지. 연말 뮤지컬을 챙겨 보는 50대가 정리한 허리·골반 푸는 순서입니다.",
+    category: "exercise",
+    date: "2026-12-07",
+    url: "/posts/after-long-sitting-hip-stretch.html",
+    image: "/img/after-long-sitting-hip-stretch-1.jpg",
+  },
+  {
+    id: "acute-pancreatitis-signs",
+    title: "급성 췌장염 증상, 과음·기름진 음식 뒤 윗배 통증이 등까지 갈 때",
+    summary:
+      "송년회 다음 날 윗배 통증으로 웅크린 남편을 보며 정리한, 급성 췌장염 의심 신호와 응급실 기준 체크리스트입니다.",
+    category: "disease",
+    date: "2026-12-07",
+    url: "/posts/acute-pancreatitis-signs.html",
+    image: "/img/acute-pancreatitis-signs-1.jpg",
+  },
+  {
+    id: "low-sugar-christmas-cookies",
+    title: "크리스마스 쿠키 설탕 줄여 굽는 법 (퍼석하지 않게 식감 살리는 요령)",
+    summary:
+      "아이와 쿠키를 굽는 아빠가 설탕을 반으로 줄였다 실패한 뒤 찾은 방법. 줄여도 되는 비율, 설탕의 역할, 실패별 수정표와 반죽 전 체크리스트를 담았습니다.",
+    category: "diet",
+    date: "2026-12-07",
+    url: "/posts/low-sugar-christmas-cookies.html",
+    image: "/img/low-sugar-christmas-cookies-1.jpg",
+  },
+  {
+    id: "holiday-drowsy-driving",
+    title: "장거리 운전 졸음 막는 법: 크리스마스 가족 여행 출발 전부터 쉼터까지",
+    summary:
+      "가족 여행 운전대를 잡는 아빠가 정리한 장거리 졸음운전 예방법. 출발 전, 달리는 동안, 쉼터에서 할 일을 단계별로 담았어요.",
+    category: "life",
+    date: "2026-12-07",
+    url: "/posts/holiday-drowsy-driving.html",
+    image: "/img/holiday-drowsy-driving-1.jpg",
+  },
+  {
     id: "shingles-early-symptoms",
     title: "대상포진 초기 증상과 예방접종 정보 (발진 전에 오는 통증 신호)",
     summary:
