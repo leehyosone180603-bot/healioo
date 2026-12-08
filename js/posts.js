@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "daily-protein-intake-per-weight",
+    title: "단백질 하루 얼마나? 체중별 권장량과 끼니 나눠 먹기",
+    summary:
+      "운동을 시작하며 단백질을 챙기려는 사람을 위해, 체중을 기준으로 하루 단백질 양을 가늠하는 법과 끼니에 나눠 먹는 요령, 식품별 대략치, 흔한 오해를 정리했습니다.",
+    category: "diet",
+    date: "2026-12-08",
+    url: "/posts/daily-protein-intake-per-weight.html",
+    image: "",
+  },
+  {
     id: "beginner-core-deadbug-birddog",
     title: "허리 안 아픈 코어 운동 초보 루틴, 데드버그·버드독 바른 자세",
     summary:
