@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "acid-reflux-symptoms-lifestyle",
+    title: "역류성 식도염 증상과 생활습관 교정 (눕기 전 음식·자세)",
+    summary:
+      "야근과 야식이 잦아 속쓰림을 달고 사는 사람을 위해, 역류성 식도염의 흔한 증상과 식사·수면 자세 교정법, 그리고 병원에 가 봐야 하는 경고 신호를 정리했습니다.",
+    category: "disease",
+    date: "2026-12-08",
+    url: "/posts/acid-reflux-symptoms-lifestyle.html",
+    image: "",
+  },
+  {
     id: "tofu-storage-after-opening",
     title: "두부 개봉 후 보관법과 상한 두부 구별법 (물에 담가 며칠까지)",
     summary:
