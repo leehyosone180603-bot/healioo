@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "tofu-storage-after-opening",
+    title: "두부 개봉 후 보관법과 상한 두부 구별법 (물에 담가 며칠까지)",
+    summary:
+      "두부를 한 모 다 못 쓰고 남겼을 때 물에 담가 보관하는 법, 냉동 두부 활용, 상했는지 냄새·촉감으로 구별하는 법을 자취 기준으로 정리했습니다.",
+    category: "food",
+    date: "2026-12-08",
+    url: "/posts/tofu-storage-after-opening.html",
+    image: "",
+  },
+  {
     id: "christmas-cake-nutrition-label",
     title: "크리스마스 케이크 칼로리·당류, 한 조각 영양성분표로 계산하는 법 (생크림·초코)",
     summary:
