@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "beginner-core-deadbug-birddog",
+    title: "허리 안 아픈 코어 운동 초보 루틴, 데드버그·버드독 바른 자세",
+    summary:
+      "윗몸일으키기로 허리만 아팠던 사람을 위해, 허리에 무리가 덜 가는 코어 운동 데드버그·버드독·플랭크의 바른 자세와 초보 횟수, 주의점을 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-08",
+    url: "/posts/beginner-core-deadbug-birddog.html",
+    image: "",
+  },
+  {
     id: "acid-reflux-symptoms-lifestyle",
     title: "역류성 식도염 증상과 생활습관 교정 (눕기 전 음식·자세)",
     summary:
