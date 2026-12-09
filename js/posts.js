@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "snoring-causes-side-sleeping",
+    title: "코골이 원인과 옆으로 자면 나아질까 (수면무호흡 의심 신호)",
+    summary:
+      "코골이가 왜 생기는지, 옆으로 자기·체중·금주 같은 생활 교정이 얼마나 도움이 되는지, 그리고 병원에 가 봐야 하는 수면무호흡 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-09",
+    url: "/posts/snoring-causes-side-sleeping.html",
+    image: "",
+  },
+  {
     id: "proper-handwashing-6-steps",
     title: "올바른 손 씻기 6단계와 30초 방법 (감염 예방 기본 위생)",
     summary:
