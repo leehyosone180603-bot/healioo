@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "oatmeal-types-easy-breakfast",
+    title: "오트밀 종류와 간단한 아침 조리법 (물·우유 비율, 롤드·스틸컷 차이)",
+    summary:
+      "아침을 자주 거르던 사람이 오트밀로 바꾸며 알게 된 종류별 차이, 전자레인지·오버나이트 조리법, 물과 우유 비율, 토핑 요령을 정리했습니다.",
+    category: "food",
+    date: "2026-12-09",
+    url: "/posts/oatmeal-types-easy-breakfast.html",
+    image: "",
+  },
+  {
     id: "iron-deficiency-anemia-foods",
     title: "빈혈 증상과 철분 많은 음식, 영양제 먹을 때 주의할 점",
     summary:
