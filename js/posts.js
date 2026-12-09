@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "proper-handwashing-6-steps",
+    title: "올바른 손 씻기 6단계와 30초 방법 (감염 예방 기본 위생)",
+    summary:
+      "감기와 장염 같은 감염을 줄이는 가장 기본인 손 씻기. 비누로 30초 씻는 6단계 순서와 손을 씻어야 하는 때, 손소독제를 쓰는 요령을 아이에게 가르칠 수 있게 정리했습니다.",
+    category: "life",
+    date: "2026-12-09",
+    url: "/posts/proper-handwashing-6-steps.html",
+    image: "",
+  },
+  {
     id: "oatmeal-types-easy-breakfast",
     title: "오트밀 종류와 간단한 아침 조리법 (물·우유 비율, 롤드·스틸컷 차이)",
     summary:
