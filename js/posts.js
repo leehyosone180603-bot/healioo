@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "health-checkup-fasting-guide",
+    title: "건강검진 전날 주의사항과 공복 시간 (물·커피·약은 되나)",
+    summary:
+      "첫 직장 건강검진을 앞두고 헷갈리는 공복 시간, 물·커피·약·흡연을 해도 되는지, 전날 피해야 할 음식과 운동을 검진기관 안내 기준으로 정리했습니다.",
+    category: "info",
+    date: "2026-12-09",
+    url: "/posts/health-checkup-fasting-guide.html",
+    image: "",
+  },
+  {
     id: "forward-head-neck-stretch-office",
     title: "거북목 완화 스트레칭, 목·어깨 뭉침 푸는 5분 루틴 (사무직)",
     summary:
