@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "forward-head-neck-stretch-office",
+    title: "거북목 완화 스트레칭, 목·어깨 뭉침 푸는 5분 루틴 (사무직)",
+    summary:
+      "재택·사무로 하루 종일 모니터를 보는 사람이 목과 어깨가 뻐근할 때 자리에서 바로 하는 5분 스트레칭과 자세·환경 교정 포인트를 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-09",
+    url: "/posts/forward-head-neck-stretch-office.html",
+    image: "",
+  },
+  {
     id: "diet-lunch-eating-out-choices",
     title: "다이어트 중 점심 외식 메뉴 고르는 법 (한식·분식·면류 요령)",
     summary:
