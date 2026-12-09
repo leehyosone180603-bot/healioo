@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "humidifier-use-and-cleaning",
+    title: "가습기 올바른 사용법과 청소 주기 (겨울 실내 습도 관리)",
+    summary:
+      "겨울철 건조함 때문에 가습기를 쓰는 집을 위해, 적정 습도와 가습기 종류별 차이, 매일 물 갈기·주기적 세척 같은 위생 관리법과 과습 주의점을 정리했습니다.",
+    category: "life",
+    date: "2026-12-09",
+    url: "/posts/humidifier-use-and-cleaning.html",
+    image: "",
+  },
+  {
     id: "health-checkup-fasting-guide",
     title: "건강검진 전날 주의사항과 공복 시간 (물·커피·약은 되나)",
     summary:
