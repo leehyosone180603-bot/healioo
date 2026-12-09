@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "diet-lunch-eating-out-choices",
+    title: "다이어트 중 점심 외식 메뉴 고르는 법 (한식·분식·면류 요령)",
+    summary:
+      "매일 점심을 밖에서 사 먹는 직장인이 다이어트 중 메뉴를 고를 때 쓰는 기준과, 한식·분식·면류·고깃집별 현실적인 선택 요령, 덜어 먹는 법을 정리했습니다.",
+    category: "diet",
+    date: "2026-12-09",
+    url: "/posts/diet-lunch-eating-out-choices.html",
+    image: "",
+  },
+  {
     id: "daily-protein-intake-per-weight",
     title: "단백질 하루 얼마나? 체중별 권장량과 끼니 나눠 먹기",
     summary:
