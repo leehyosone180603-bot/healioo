@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "boiled-egg-timing-peeling",
+    title: "삶은 달걀 반숙·완숙 삶는 시간과 껍질 잘 까지는 법",
+    summary:
+      "반숙·완숙 삶는 시간을 끓는 물 기준으로 정리하고, 껍질이 깨지지 않게 삶는 법과 잘 까지는 요령, 삶은 달걀 보관 기간까지 한 번에 알려드립니다.",
+    category: "food",
+    date: "2026-12-09",
+    url: "/posts/boiled-egg-timing-peeling.html",
+    image: "",
+  },
+  {
     id: "snoring-causes-side-sleeping",
     title: "코골이 원인과 옆으로 자면 나아질까 (수면무호흡 의심 신호)",
     summary:
