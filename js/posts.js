@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "iron-deficiency-anemia-foods",
+    title: "빈혈 증상과 철분 많은 음식, 영양제 먹을 때 주의할 점",
+    summary:
+      "자주 어지럽고 쉽게 피곤한 가족을 보며 정리한 철분 부족(빈혈)의 흔한 증상, 철분이 많은 음식과 흡수를 돕는 법, 영양제를 먹을 때 알아 둘 점입니다.",
+    category: "disease",
+    date: "2026-12-09",
+    url: "/posts/iron-deficiency-anemia-foods.html",
+    image: "",
+  },
+  {
     id: "humidifier-use-and-cleaning",
     title: "가습기 올바른 사용법과 청소 주기 (겨울 실내 습도 관리)",
     summary:
