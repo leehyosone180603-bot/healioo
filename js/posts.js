@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "ibs-symptoms-lifestyle-management",
+    title: "과민성 대장 증후군 증상과 생활관리 (설사·변비·복통)",
+    summary:
+      "과민성 대장 증후군(IBS)의 증상과 설사형·변비형 등 유형, 증상을 부추기는 요인, 집에서 하는 생활관리와 저포드맵 주의점, 병원에 가야 할 경고 신호를 정리했습니다.",
+    category: "disease",
+    date: "2026-12-10",
+    url: "/posts/ibs-symptoms-lifestyle-management.html",
+    image: "",
+  },
+  {
     id: "boiled-egg-timing-peeling",
     title: "삶은 달걀 반숙·완숙 삶는 시간과 껍질 잘 까지는 법",
     summary:
