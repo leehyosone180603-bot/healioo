@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "prevent-yoyo-weight-maintenance",
+    title: "다이어트 요요 막는 법, 뺀 살 유지하는 유지어트 요령",
+    summary:
+      "힘들게 뺀 살이 다시 찌는 이유와 요요를 막는 법, 급격한 감량을 피하고 근육을 지키며 목표 후 서서히 조절하는 유지어트 요령을 정리했습니다.",
+    category: "diet",
+    date: "2026-12-10",
+    url: "/posts/prevent-yoyo-weight-maintenance.html",
+    image: "",
+  },
+  {
     id: "lunge-proper-form-beginner",
     title: "런지 바른 자세와 무릎 안 아프게 하는 법 (초보 하체 운동)",
     summary:
