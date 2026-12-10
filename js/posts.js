@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "cheat-day-diet-guide",
+    title: "다이어트 치팅데이 제대로 하는 법 (주기·양·다음 날 관리)",
+    summary:
+      "다이어트 치팅데이의 효과 논쟁, 폭식으로 번지지 않게 하는 주기와 양, 다음 날 늘어난 체중(수분·글리코겐)의 정체와 대처법을 정리했습니다.",
+    category: "diet",
+    date: "2026-12-10",
+    url: "/posts/cheat-day-diet-guide.html",
+    image: "",
+  },
+  {
     id: "foam-roller-how-to-use",
     title: "폼롤러 사용법, 종아리·허벅지·등 부위별 푸는 법과 주의점",
     summary:
