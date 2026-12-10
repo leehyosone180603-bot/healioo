@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "foam-roller-how-to-use",
+    title: "폼롤러 사용법, 종아리·허벅지·등 부위별 푸는 법과 주의점",
+    summary:
+      "폼롤러로 종아리·허벅지·등을 부위별로 푸는 방법과 시간·강도 기준, 허리·관절처럼 피해야 할 부위와 주의할 점을 초보도 따라 하기 쉽게 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-10",
+    url: "/posts/foam-roller-how-to-use.html",
+    image: "",
+  },
+  {
     id: "ibs-symptoms-lifestyle-management",
     title: "과민성 대장 증후군 증상과 생활관리 (설사·변비·복통)",
     summary:
