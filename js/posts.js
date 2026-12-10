@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "how-to-stop-nosebleed",
+    title: "코피 자주 날 때 멈추는 법과 올바른 자세 (고개 숙이기·콧방울 압박)",
+    summary:
+      "코피가 날 때 고개를 앞으로 숙이고 콧방울을 누르는 올바른 지혈 방법, 자주 나는 이유와 예방법, 병원에 가야 할 경고 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-10",
+    url: "/posts/how-to-stop-nosebleed.html",
+    image: "",
+  },
+  {
     id: "use-by-vs-sell-by-date",
     title: "유통기한 지난 음식 먹어도 될까? 소비기한과 차이 (우유·달걀·식빵)",
     summary:
