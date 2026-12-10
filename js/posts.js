@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "bathroom-mold-removal-prevention",
+    title: "욕실 곰팡이 제거와 예방법 (환기·물기·락스 주의)",
+    summary:
+      "락스로 지워도 재발하는 욕실 곰팡이를 물기·환기로 예방하는 법, 제거 재료 선택과 락스 혼합 금지 안전 수칙, 실리콘 재시공까지 정리했습니다.",
+    category: "life",
+    date: "2026-12-10",
+    url: "/posts/bathroom-mold-removal-prevention.html",
+    image: "",
+  },
+  {
     id: "gout-early-symptoms-foods",
     title: "통풍 초기 증상과 조심해야 할 음식 (엄지발가락 통증·요산)",
     summary:
