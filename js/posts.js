@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "lunge-proper-form-beginner",
+    title: "런지 바른 자세와 무릎 안 아프게 하는 법 (초보 하체 운동)",
+    summary:
+      "런지에서 무릎이 아픈 흔한 원인과 바로잡는 자세(무릎 방향·보폭·상체 각도), 초보용 리버스 런지, 안전한 횟수와 주의점을 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-10",
+    url: "/posts/lunge-proper-form-beginner.html",
+    image: "",
+  },
+  {
     id: "how-to-stop-nosebleed",
     title: "코피 자주 날 때 멈추는 법과 올바른 자세 (고개 숙이기·콧방울 압박)",
     summary:
