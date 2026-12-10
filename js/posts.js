@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "use-by-vs-sell-by-date",
+    title: "유통기한 지난 음식 먹어도 될까? 소비기한과 차이 (우유·달걀·식빵)",
+    summary:
+      "유통기한과 소비기한의 차이, 우유·달걀·식빵 등 품목별 기한 예시, 날짜가 지났을 때 먹어도 되는지 판단하는 기준과 개봉 후 확인법을 정리했습니다.",
+    category: "life",
+    date: "2026-12-10",
+    url: "/posts/use-by-vs-sell-by-date.html",
+    image: "",
+  },
+  {
     id: "cheat-day-diet-guide",
     title: "다이어트 치팅데이 제대로 하는 법 (주기·양·다음 날 관리)",
     summary:
