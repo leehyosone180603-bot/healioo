@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "banana-storage-ripening",
+    title: "바나나 오래 보관하는 법과 갈변 막기 (꼭지 감싸기·냉장·냉동)",
+    summary:
+      "바나나가 빨리 무르고 갈변하는 이유와 오래 보관하는 법, 냉장은 언제 넣어야 하는지, 냉동 보관과 초파리 줄이는 요령을 정리했습니다.",
+    category: "food",
+    date: "2026-12-10",
+    url: "/posts/banana-storage-ripening.html",
+    image: "",
+  },
+  {
     id: "prevent-yoyo-weight-maintenance",
     title: "다이어트 요요 막는 법, 뺀 살 유지하는 유지어트 요령",
     summary:
