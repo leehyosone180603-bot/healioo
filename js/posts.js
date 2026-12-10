@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "gout-early-symptoms-foods",
+    title: "통풍 초기 증상과 조심해야 할 음식 (엄지발가락 통증·요산)",
+    summary:
+      "통풍의 초기 증상과 엄지발가락 통증의 특징, 퓨린이 많아 조심해야 할 음식과 술, 요산 관리와 병원 진료가 필요한 이유를 정리했습니다.",
+    category: "disease",
+    date: "2026-12-10",
+    url: "/posts/gout-early-symptoms-foods.html",
+    image: "",
+  },
+  {
     id: "banana-storage-ripening",
     title: "바나나 오래 보관하는 법과 갈변 막기 (꼭지 감싸기·냉장·냉동)",
     summary:
