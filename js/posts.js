@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "eggs-per-day-cholesterol",
+    title: "계란 하루 몇 개 먹어도 될까? 콜레스테롤과 적정 섭취량",
+    summary:
+      "계란을 하루 몇 개까지 먹어도 되는지, 콜레스테롤 걱정이 사실인지, 고지혈증 등 조심할 사람과 건강하게 먹는 조리법까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-11",
+    url: "/posts/eggs-per-day-cholesterol.html",
+    image: "",
+  },
+  {
     id: "squat-proper-form-beginner",
     title: "스쿼트 바른 자세와 무릎 안 아프게 하는 법 (초보 하체 운동)",
     summary:
