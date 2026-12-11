@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "onion-storage-and-prep",
+    title: "양파 보관법과 눈물 없이 손질하는 법 (통양파·자른 양파·냉동)",
+    summary:
+      "통양파 실온 보관과 자른 양파 냉장·냉동법, 눈물을 줄이는 손질 요령, 냄새·싹 관리까지 양파를 오래 신선하게 쓰는 법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-11",
+    url: "/posts/onion-storage-and-prep.html",
+    image: "",
+  },
+  {
     id: "bad-breath-causes-remedies",
     title: "입냄새 원인과 없애는 법 (혀 백태·구강 건조·편도결석)",
     summary:
