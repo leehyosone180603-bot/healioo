@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "diet-plateau-breakthrough",
+    title: "다이어트 정체기 원인과 극복법 (대사 적응·숨은 칼로리·다이어트 브레이크)",
+    summary:
+      "똑같이 먹고 운동해도 체중이 멈추는 다이어트 정체기의 원인(대사 적응·숨은 칼로리)과 활동량·근력·다이어트 브레이크 등 깨는 방법을 정리했습니다.",
+    category: "diet",
+    date: "2026-12-11",
+    url: "/posts/diet-plateau-breakthrough.html",
+    image: "",
+  },
+  {
     id: "pushup-proper-form-beginner",
     title: "팔굽혀펴기(푸시업) 바른 자세와 초보 단계 (벽·무릎부터)",
     summary:
