@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "fatty-liver-causes-management",
+    title: "지방간 원인과 관리법 (술 안 마셔도 생기는 비알코올성)",
+    summary:
+      "술을 안 마셔도 생기는 비알코올성 지방간의 원인과 위험 요인(과당·대사), 증상, 체중·식습관·운동 중심의 관리법과 병원 진료가 필요한 경우를 정리했습니다.",
+    category: "disease",
+    date: "2026-12-11",
+    url: "/posts/fatty-liver-causes-management.html",
+    image: "",
+  },
+  {
     id: "onion-storage-and-prep",
     title: "양파 보관법과 눈물 없이 손질하는 법 (통양파·자른 양파·냉동)",
     summary:
