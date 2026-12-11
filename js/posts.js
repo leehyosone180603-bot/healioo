@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "carpal-tunnel-syndrome-symptoms",
+    title: "손목터널증후군 증상과 자가진단·완화법 (밤 저림·정중신경)",
+    summary:
+      "손목터널증후군의 증상과 정중신경, 팔렌·티넬 자가 검사, 손목 보호와 생활관리 완화법, 병원에 가야 할 신호까지 정리했습니다.",
+    category: "disease",
+    date: "2026-12-12",
+    url: "/posts/carpal-tunnel-syndrome-symptoms.html",
+    image: "",
+  },
+  {
     id: "eggs-per-day-cholesterol",
     title: "계란 하루 몇 개 먹어도 될까? 콜레스테롤과 적정 섭취량",
     summary:
