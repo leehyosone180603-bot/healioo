@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "pushup-proper-form-beginner",
+    title: "팔굽혀펴기(푸시업) 바른 자세와 초보 단계 (벽·무릎부터)",
+    summary:
+      "푸시업의 바른 자세와 허리 처짐 같은 흔한 실수, 초보가 벽·무릎 푸시업으로 시작하는 단계, 손목 통증과 횟수 조절법을 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-11",
+    url: "/posts/pushup-proper-form-beginner.html",
+    image: "",
+  },
+  {
     id: "fatty-liver-causes-management",
     title: "지방간 원인과 관리법 (술 안 마셔도 생기는 비알코올성)",
     summary:
