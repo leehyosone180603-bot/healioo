@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "squat-proper-form-beginner",
+    title: "스쿼트 바른 자세와 무릎 안 아프게 하는 법 (초보 하체 운동)",
+    summary:
+      "스쿼트에서 무릎이 아픈 흔한 실수와 바로잡는 자세(엉덩이·무릎 방향·뒤꿈치), 안전한 깊이와 허리 말림 방지, 초보 시작 단계와 횟수를 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-11",
+    url: "/posts/squat-proper-form-beginner.html",
+    image: "",
+  },
+  {
     id: "eye-twitching-causes",
     title: "눈 떨림 원인과 줄이는 법 (피로·카페인·마그네슘·병원 신호)",
     summary:
