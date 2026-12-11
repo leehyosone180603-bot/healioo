@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "eye-twitching-causes",
+    title: "눈 떨림 원인과 줄이는 법 (피로·카페인·마그네슘·병원 신호)",
+    summary:
+      "눈꺼풀이 떨리는 흔한 원인(피로·카페인·스트레스)과 마그네슘 효과 논란, 떨림을 줄이는 법, 병원에 가야 할 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-11",
+    url: "/posts/eye-twitching-causes.html",
+    image: "",
+  },
+  {
     id: "electric-blanket-low-temp-burn",
     title: "전기장판 저온화상 예방과 안전하게 쓰는 법 (온도·시간·보관)",
     summary:
