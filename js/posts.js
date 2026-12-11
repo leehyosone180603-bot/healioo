@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "electric-blanket-low-temp-burn",
+    title: "전기장판 저온화상 예방과 안전하게 쓰는 법 (온도·시간·보관)",
+    summary:
+      "전기장판 저온화상이 생기는 이유와 온도·사용 시간, 열을 가두지 않는 법, 당뇨·어르신 주의, 보관·점검과 화상 대처까지 안전하게 쓰는 법을 정리했습니다.",
+    category: "life",
+    date: "2026-12-11",
+    url: "/posts/electric-blanket-low-temp-burn.html",
+    image: "",
+  },
+  {
     id: "diet-plateau-breakthrough",
     title: "다이어트 정체기 원인과 극복법 (대사 적응·숨은 칼로리·다이어트 브레이크)",
     summary:
