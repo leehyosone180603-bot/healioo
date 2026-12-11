@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "bad-breath-causes-remedies",
+    title: "입냄새 원인과 없애는 법 (혀 백태·구강 건조·편도결석)",
+    summary:
+      "양치를 해도 나는 입냄새의 흔한 원인(혀 백태·구강 건조·편도결석·잇몸병)과 집에서 줄이는 법, 가글의 한계, 치과·이비인후과 진료 시점을 정리했습니다.",
+    category: "info",
+    date: "2026-12-11",
+    url: "/posts/bad-breath-causes-remedies.html",
+    image: "",
+  },
+  {
     id: "bathroom-mold-removal-prevention",
     title: "욕실 곰팡이 제거와 예방법 (환기·물기·락스 주의)",
     summary:
