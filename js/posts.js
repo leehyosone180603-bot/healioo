@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "plantar-fasciitis-symptoms",
+    title: "족저근막염 증상과 관리법 (아침 첫발 통증·스트레칭·신발)",
+    summary:
+      "아침 첫발 통증이 특징인 족저근막염의 증상과 원인, 발가락 당기기 스트레칭과 신발·얼음 관리, 병원에 가야 할 신호까지 정리했습니다.",
+    category: "disease",
+    date: "2026-12-12",
+    url: "/posts/plantar-fasciitis-symptoms.html",
+    image: "",
+  },
+  {
     id: "potato-storage-solanine",
     title: "감자 보관법과 싹·녹색 감자 판단법 (솔라닌 주의)",
     summary:
