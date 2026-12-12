@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "fridge-odor-removal",
+    title: "냉장고 냄새 제거 방법과 원인 (청소·베이킹소다·밀폐)",
+    summary:
+      "냉장고 냄새의 원인과 탈취제보다 먼저 해야 할 청소, 베이킹소다·커피 찌꺼기를 제대로 쓰는 법, 밀폐 보관 등 재발을 막는 습관을 정리했습니다.",
+    category: "life",
+    date: "2026-12-12",
+    url: "/posts/fridge-odor-removal.html",
+    image: "",
+  },
+  {
     id: "nuts-daily-intake",
     title: "견과류 하루 적정량과 고르는 법 (한 줌·무염·열량)",
     summary:
