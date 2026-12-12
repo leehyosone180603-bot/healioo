@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "broccoli-benefits-cooking",
+    title: "브로콜리 효능과 영양 살리는 조리법 (찌기·데치기·보관)",
+    summary:
+      "브로콜리의 영양과 효능, 삶기보다 찌기가 좋은 이유, 꽃봉오리 세척과 줄기 손질, 냉장·냉동 보관법까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-12",
+    url: "/posts/broccoli-benefits-cooking.html",
+    image: "",
+  },
+  {
     id: "nasal-congestion-relief",
     title: "코막힘 빨리 뚫는 법과 스프레이 주의 (식염수·약물성 비염)",
     summary:
