@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "shoe-odor-removal",
+    title: "신발 냄새 제거 방법과 원인 (말리기·베이킹소다·습관)",
+    summary:
+      "신발 냄새의 원인(세균·습기)과 완전히 말리는 법, 베이킹소다·알코올 탈취·살균, 번갈아 신기 등 재발을 막는 습관을 정리했습니다.",
+    category: "life",
+    date: "2026-12-12",
+    url: "/posts/shoe-odor-removal.html",
+    image: "",
+  },
+  {
     id: "broccoli-benefits-cooking",
     title: "브로콜리 효능과 영양 살리는 조리법 (찌기·데치기·보관)",
     summary:
