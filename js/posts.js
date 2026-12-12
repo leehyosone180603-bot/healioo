@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "potato-storage-solanine",
+    title: "감자 보관법과 싹·녹색 감자 판단법 (솔라닌 주의)",
+    summary:
+      "감자를 오래 보관하는 법과 냉장 주의, 싹·녹색으로 변한 감자의 솔라닌과 먹어도 되는지 판단 기준, 버려야 할 경우까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-12",
+    url: "/posts/potato-storage-solanine.html",
+    image: "",
+  },
+  {
     id: "fridge-odor-removal",
     title: "냉장고 냄새 제거 방법과 원인 (청소·베이킹소다·밀폐)",
     summary:
