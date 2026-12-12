@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "nasal-congestion-relief",
+    title: "코막힘 빨리 뚫는 법과 스프레이 주의 (식염수·약물성 비염)",
+    summary:
+      "막힌 코를 완화하는 식염수·증기·수분 방법과 혈관수축제 스프레이의 약물성 비염 주의, 병원에 가야 할 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-12",
+    url: "/posts/nasal-congestion-relief.html",
+    image: "",
+  },
+  {
     id: "boost-basal-metabolic-rate",
     title: "기초대사량 높이는 법과 오해 (극단적 다이어트가 낮추는 이유)",
     summary:
