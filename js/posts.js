@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "nuts-daily-intake",
+    title: "견과류 하루 적정량과 고르는 법 (한 줌·무염·열량)",
+    summary:
+      "견과류 하루 적정량(한 줌·약 28~30g)과 열량, 무염 제품 고르는 법과 덜어 먹는 요령, 알레르기·보관 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-12",
+    url: "/posts/nuts-daily-intake.html",
+    image: "",
+  },
+  {
     id: "how-to-stop-hiccups",
     title: "딸꾹질 멈추는 법과 원인 (숨 참기·찬물·병원 기준)",
     summary:
