@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "how-to-stop-hiccups",
+    title: "딸꾹질 멈추는 법과 원인 (숨 참기·찬물·병원 기준)",
+    summary:
+      "딸꾹질이 나는 원인과 숨 참기·찬물 등 바로 해 볼 수 있는 방법, 자주 날 때 줄이는 법, 48시간 넘게 지속될 때 병원에 가야 하는 기준을 정리했습니다.",
+    category: "info",
+    date: "2026-12-12",
+    url: "/posts/how-to-stop-hiccups.html",
+    image: "",
+  },
+  {
     id: "washing-machine-tub-cleaning",
     title: "세탁기 통세척 방법과 주기 (곰팡이·냄새 잡기)",
     summary:
