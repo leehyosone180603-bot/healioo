@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "washing-machine-tub-cleaning",
+    title: "세탁기 통세척 방법과 주기 (곰팡이·냄새 잡기)",
+    summary:
+      "세탁기 통세척 주기와 과탄산소다·식초 등 방법, 고무패킹·세제통 관리, 락스 혼합 금지 안전 수칙과 곰팡이 재발을 막는 습관을 정리했습니다.",
+    category: "life",
+    date: "2026-12-12",
+    url: "/posts/washing-machine-tub-cleaning.html",
+    image: "",
+  },
+  {
     id: "carpal-tunnel-syndrome-symptoms",
     title: "손목터널증후군 증상과 자가진단·완화법 (밤 저림·정중신경)",
     summary:
