@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "boost-basal-metabolic-rate",
+    title: "기초대사량 높이는 법과 오해 (극단적 다이어트가 낮추는 이유)",
+    summary:
+      "기초대사량의 뜻과 극단적 다이어트가 대사를 낮추는 이유, 근력운동·단백질 등 현실적으로 지키고 높이는 법, 과장 정보 거르는 법을 정리했습니다.",
+    category: "diet",
+    date: "2026-12-12",
+    url: "/posts/boost-basal-metabolic-rate.html",
+    image: "",
+  },
+  {
     id: "plantar-fasciitis-symptoms",
     title: "족저근막염 증상과 관리법 (아침 첫발 통증·스트레칭·신발)",
     summary:
