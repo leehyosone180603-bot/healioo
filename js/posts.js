@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "glute-bridge-form-beginner",
+    title: "힙 브리지 효과와 바른 자세 (초보 엉덩이 운동·흔한 실수)",
+    summary:
+      "누워서 하는 힙 브리지의 효과와 바른 자세, 허리로 들기 같은 흔한 실수, 초보 횟수와 난도 올리는 법을 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-13",
+    url: "/posts/glute-bridge-form-beginner.html",
+    image: "",
+  },
+  {
     id: "shoe-odor-removal",
     title: "신발 냄새 제거 방법과 원인 (말리기·베이킹소다·습관)",
     summary:
