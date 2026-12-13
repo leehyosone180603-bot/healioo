@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "cold-hands-feet-causes",
+    title: "수족냉증 원인과 손발 따뜻하게 하는 법 (겨울 손발 차가움)",
+    summary:
+      "손발이 유난히 차가운 수족냉증의 원인과 몸 전체를 데우는 보온법, 운동·금연 등 생활 습관, 레이노 등 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-13",
+    url: "/posts/cold-hands-feet-causes.html",
+    image: "",
+  },
+  {
     id: "diet-constipation-relief",
     title: "다이어트 중 변비 원인과 해결법 (식이섬유·물·식사량)",
     summary:
