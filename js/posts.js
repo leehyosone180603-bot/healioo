@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "dry-eye-relief",
+    title: "안구건조증 증상과 완화법 (인공눈물·습도·깜빡임)",
+    summary:
+      "눈이 뻑뻑한 안구건조증의 원인과 증상, 습도·깜빡임·화면 휴식 등 완화법과 인공눈물 사용 요령, 안과에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-13",
+    url: "/posts/dry-eye-relief.html",
+    image: "",
+  },
+  {
     id: "healthy-weight-loss-rate",
     title: "건강한 다이어트 감량 속도 (한 달 몇 kg·주당 기준)",
     summary:
