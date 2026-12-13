@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "healthy-weight-loss-rate",
+    title: "건강한 다이어트 감량 속도 (한 달 몇 kg·주당 기준)",
+    summary:
+      "건강한 다이어트 감량 속도는 주당 0.5~1kg·월 2~4kg. 천천히 빼야 하는 이유와 하루 칼로리 적자 계산, 내 페이스 지키는 법을 정리했습니다.",
+    category: "diet",
+    date: "2026-12-13",
+    url: "/posts/healthy-weight-loss-rate.html",
+    image: "",
+  },
+  {
     id: "migraine-symptoms-vs-tension",
     title: "편두통 증상과 긴장성 두통 차이 (전조·유발요인·관리)",
     summary:
