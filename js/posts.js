@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "tangerine-benefits-storage",
+    title: "귤 효능과 하루 적정량·보관법 (곰팡이 막고 오래 먹기)",
+    summary:
+      "귤의 영양과 효능, 하루 2~3개 적정량과 당뇨 주의, 곰팡이 없이 오래 보관하는 법, 곰팡이 핀 귤을 도려내면 안 되는 이유까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-13",
+    url: "/posts/tangerine-benefits-storage.html",
+    image: "",
+  },
+  {
     id: "cold-hands-feet-causes",
     title: "수족냉증 원인과 손발 따뜻하게 하는 법 (겨울 손발 차가움)",
     summary:
