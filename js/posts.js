@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "resistance-band-beginner-guide",
+    title: "저항밴드 운동 초보 가이드 (밴드 고르기·전신 루틴·안전)",
+    summary:
+      "저항밴드 운동의 장점과 밴드 종류·강도 고르는 법, 초보 전신 루틴과 횟수·빈도, 밴드가 끊어지지 않게 안전하게 쓰는 법을 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-13",
+    url: "/posts/resistance-band-beginner-guide.html",
+    image: "",
+  },
+  {
     id: "winter-static-electricity-prevention",
     title: "겨울 정전기 없애는 법과 원인 (습도·보습·열쇠 방전)",
     summary:
