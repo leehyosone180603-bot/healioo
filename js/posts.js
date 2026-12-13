@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "migraine-symptoms-vs-tension",
+    title: "편두통 증상과 긴장성 두통 차이 (전조·유발요인·관리)",
+    summary:
+      "편두통 증상과 긴장성 두통의 차이, 전조(아우라), 스트레스·수면 등 유발요인과 두통 일기 관리, 바로 병원에 가야 할 신호를 정리했습니다.",
+    category: "disease",
+    date: "2026-12-13",
+    url: "/posts/migraine-symptoms-vs-tension.html",
+    image: "",
+  },
+  {
     id: "resistance-band-beginner-guide",
     title: "저항밴드 운동 초보 가이드 (밴드 고르기·전신 루틴·안전)",
     summary:
