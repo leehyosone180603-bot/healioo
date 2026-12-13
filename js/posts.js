@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "diet-constipation-relief",
+    title: "다이어트 중 변비 원인과 해결법 (식이섬유·물·식사량)",
+    summary:
+      "다이어트하면 변비가 생기는 이유와 식이섬유를 물과 함께 늘리는 법, 변비를 푸는 음식·운동 습관, 병원에 가야 할 신호를 정리했습니다.",
+    category: "diet",
+    date: "2026-12-13",
+    url: "/posts/diet-constipation-relief.html",
+    image: "",
+  },
+  {
     id: "frozen-shoulder-symptoms",
     title: "오십견(동결견) 증상과 스트레칭 (회전근개와 구별·경과)",
     summary:
