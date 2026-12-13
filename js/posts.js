@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "frozen-shoulder-symptoms",
+    title: "오십견(동결견) 증상과 스트레칭 (회전근개와 구별·경과)",
+    summary:
+      "오십견의 증상과 운동범위 제한, 회전근개 파열과 구별법, 펜듈럼 등 스트레칭과 관리, 경과와 병원에 가야 할 신호를 정리했습니다.",
+    category: "disease",
+    date: "2026-12-13",
+    url: "/posts/frozen-shoulder-symptoms.html",
+    image: "",
+  },
+  {
     id: "glute-bridge-form-beginner",
     title: "힙 브리지 효과와 바른 자세 (초보 엉덩이 운동·흔한 실수)",
     summary:
