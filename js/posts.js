@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "winter-static-electricity-prevention",
+    title: "겨울 정전기 없애는 법과 원인 (습도·보습·열쇠 방전)",
+    summary:
+      "겨울에 정전기가 심한 원인과 실내 습도 50~60% 관리, 피부·머리카락 보습, 옷·금속 접촉 요령까지 정전기를 줄이는 법을 정리했습니다.",
+    category: "life",
+    date: "2026-12-13",
+    url: "/posts/winter-static-electricity-prevention.html",
+    image: "",
+  },
+  {
     id: "tangerine-benefits-storage",
     title: "귤 효능과 하루 적정량·보관법 (곰팡이 막고 오래 먹기)",
     summary:
