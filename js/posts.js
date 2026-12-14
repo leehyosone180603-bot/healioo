@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "chapped-lips-care",
+    title: "입술 트는 이유와 관리법 (겨울 건조·각질·립밤)",
+    summary:
+      "겨울에 입술이 트는 이유와 핥기·뜯기가 나쁜 이유, 립밤·각질 관리와 피해야 할 자극 성분, 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-14",
+    url: "/posts/chapped-lips-care.html",
+    image: "",
+  },
+  {
     id: "diet-hunger-control",
     title: "다이어트 배고픔 참는 법 (식욕 조절·포만감 식사)",
     summary:
