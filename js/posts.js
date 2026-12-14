@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "wall-sit-form-beginner",
+    title: "벽 스쿼트(월싯) 효과와 바른 자세 (무릎 부담 적은 하체 운동)",
+    summary:
+      "벽 스쿼트(월싯)의 효과와 무릎 90도 바른 자세, 초보가 버티는 시간, 허리 들뜸·무릎 정렬 같은 흔한 실수까지 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-14",
+    url: "/posts/wall-sit-form-beginner.html",
+    image: "",
+  },
+  {
     id: "window-condensation-prevention",
     title: "겨울 창문 결로 없애는 법과 원인 (환기·습도·곰팡이)",
     summary:
