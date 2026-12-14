@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "window-condensation-prevention",
+    title: "겨울 창문 결로 없애는 법과 원인 (환기·습도·곰팡이)",
+    summary:
+      "겨울 창문 결로가 생기는 원인과 습도·환기로 줄이는 법, 에어캡 단열, 창틀 곰팡이를 안전하게 막고 지우는 법까지 정리했습니다.",
+    category: "life",
+    date: "2026-12-14",
+    url: "/posts/window-condensation-prevention.html",
+    image: "",
+  },
+  {
     id: "spinach-benefits-blanching",
     title: "시금치 효능과 데치는 이유·보관법 (옥살산·제철)",
     summary:
