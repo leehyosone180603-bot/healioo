@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "hypothyroidism-symptoms-guide",
+    title: "갑상선기능저하증 증상과 원인·진단 (피로·추위·체중)",
+    summary:
+      "피로·추위 민감·체중 증가 등 갑상선기능저하증 증상과 하시모토 등 원인, 혈액검사 진단, 호르몬 보충 관리와 병원에 가야 할 신호를 정리했습니다.",
+    category: "disease",
+    date: "2026-12-14",
+    url: "/posts/hypothyroidism-symptoms-guide.html",
+    image: "",
+  },
+  {
     id: "wall-sit-form-beginner",
     title: "벽 스쿼트(월싯) 효과와 바른 자세 (무릎 부담 적은 하체 운동)",
     summary:
