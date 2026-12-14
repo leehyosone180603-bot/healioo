@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "spinach-benefits-blanching",
+    title: "시금치 효능과 데치는 이유·보관법 (옥살산·제철)",
+    summary:
+      "시금치의 영양과 효능, 데쳐 먹는 이유인 옥살산과 결석 걱정, 짧게 데치는 법과 생·익힘 차이, 냉장·냉동 보관법까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-14",
+    url: "/posts/spinach-benefits-blanching.html",
+    image: "",
+  },
+  {
     id: "dry-eye-relief",
     title: "안구건조증 증상과 완화법 (인공눈물·습도·깜빡임)",
     summary:
