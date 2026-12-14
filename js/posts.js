@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "diet-hunger-control",
+    title: "다이어트 배고픔 참는 법 (식욕 조절·포만감 식사)",
+    summary:
+      "다이어트 배고픔을 참기보다 덜 배고프게 먹는 법 — 단백질·식이섬유·물로 포만감 높이기, 수면·스트레스 관리, 가짜 배고픔 구분까지 정리했습니다.",
+    category: "diet",
+    date: "2026-12-14",
+    url: "/posts/diet-hunger-control.html",
+    image: "",
+  },
+  {
     id: "hypothyroidism-symptoms-guide",
     title: "갑상선기능저하증 증상과 원인·진단 (피로·추위·체중)",
     summary:
