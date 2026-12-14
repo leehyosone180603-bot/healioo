@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "sweet-potato-benefits-storage",
+    title: "고구마 효능과 칼로리·보관법 (냉장 금지·찐/군 차이)",
+    summary:
+      "고구마의 영양과 효능, 생·찐·군고구마 칼로리 차이, 냉장하면 안 되는 이유와 올바른 보관법, 가스·당뇨 등 먹을 때 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-14",
+    url: "/posts/sweet-potato-benefits-storage.html",
+    image: "",
+  },
+  {
     id: "chapped-lips-care",
     title: "입술 트는 이유와 관리법 (겨울 건조·각질·립밤)",
     summary:
