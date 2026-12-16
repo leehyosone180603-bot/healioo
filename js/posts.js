@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "apple-benefits-storage",
+    title: "사과 효능과 하루 적정량·보관법 (껍질·갈변 막기)",
+    summary:
+      "사과의 영양과 효능, 껍질째 먹기와 세척, 하루 적정량, 깎은 사과 갈변 막기와 에틸렌 주의 보관법까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-16",
+    url: "/posts/apple-benefits-storage.html",
+    image: "",
+  },
+  {
     id: "nail-ridges-causes",
     title: "손톱 세로줄 원인과 걱정해야 할 때 (노화·가로줄 구분)",
     summary:
