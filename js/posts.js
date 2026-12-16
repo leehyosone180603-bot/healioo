@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "zero-calorie-drinks-diet",
+    title: "제로칼로리 음료, 다이어트에 도움이 될까 (효과·주의점)",
+    summary:
+      "제로칼로리 음료가 다이어트에 도움이 되는지, 식욕 자극·감미료 논란 등 주의점과 물·무가당 차 대비 똑똑하게 활용하는 법을 균형 있게 정리했습니다.",
+    category: "diet",
+    date: "2026-12-16",
+    url: "/posts/zero-calorie-drinks-diet.html",
+    image: "",
+  },
+  {
     id: "gastritis-symptoms-guide",
     title: "위염 증상과 원인·관리 (급성·만성·헬리코박터)",
     summary:
