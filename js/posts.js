@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "towel-odor-removal",
+    title: "수건 쉰내 없애는 법과 원인 (식초·베이킹소다·건조)",
+    summary:
+      "빤 수건에서 쉰내가 나는 원인과 식초·베이킹소다 2단계 세탁법, 완전 건조 등 재발을 막는 습관, 섞으면 안 되는 주의점까지 정리했습니다.",
+    category: "life",
+    date: "2026-12-16",
+    url: "/posts/towel-odor-removal.html",
+    image: "",
+  },
+  {
     id: "sweet-potato-benefits-storage",
     title: "고구마 효능과 칼로리·보관법 (냉장 금지·찐/군 차이)",
     summary:
