@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "nail-ridges-causes",
+    title: "손톱 세로줄 원인과 걱정해야 할 때 (노화·가로줄 구분)",
+    summary:
+      "손톱 세로줄이 생기는 원인과 노화·영양·건조와의 관계, 세로줄과 가로줄·검은 줄의 차이, 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-16",
+    url: "/posts/nail-ridges-causes.html",
+    image: "",
+  },
+  {
     id: "zero-calorie-drinks-diet",
     title: "제로칼로리 음료, 다이어트에 도움이 될까 (효과·주의점)",
     summary:
