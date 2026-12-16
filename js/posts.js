@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "hip-flexor-stretches-desk",
+    title: "고관절 스트레칭, 오래 앉는 사람을 위한 동작과 요령",
+    summary:
+      "오래 앉아 뻣뻣해진 고관절을 푸는 스트레칭 동작과 30~60초 유지 요령, 둔근 함께 챙기기, 통증 주의점까지 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-16",
+    url: "/posts/hip-flexor-stretches-desk.html",
+    image: "",
+  },
+  {
     id: "towel-odor-removal",
     title: "수건 쉰내 없애는 법과 원인 (식초·베이킹소다·건조)",
     summary:
