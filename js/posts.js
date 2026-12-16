@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "gastritis-symptoms-guide",
+    title: "위염 증상과 원인·관리 (급성·만성·헬리코박터)",
+    summary:
+      "명치 통증·속쓰림 등 위염 증상과 급성·만성 차이, 헬리코박터·진통제 등 원인, 생활·식이 관리와 병원에 가야 할 신호를 정리했습니다.",
+    category: "disease",
+    date: "2026-12-16",
+    url: "/posts/gastritis-symptoms-guide.html",
+    image: "",
+  },
+  {
     id: "hip-flexor-stretches-desk",
     title: "고관절 스트레칭, 오래 앉는 사람을 위한 동작과 요령",
     summary:
