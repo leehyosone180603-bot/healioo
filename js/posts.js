@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "shoulder-stretches-desk",
+    title: "어깨 스트레칭, 사무실에서 뭉친 어깨 푸는 동작 (승모근·날개뼈)",
+    summary:
+      "사무직 어깨 뭉침·결림을 자리에서 푸는 어깨 스트레칭 동작과 자주·따뜻하게 하는 요령, 통증 시 주의점과 병원에 가야 할 신호를 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-17",
+    url: "/posts/shoulder-stretches-desk.html",
+    image: "",
+  },
+  {
     id: "diet-fruit-guide",
     title: "다이어트 과일, 먹어도 될까 (적정량·당 낮은 과일·먹는 법)",
     summary:
