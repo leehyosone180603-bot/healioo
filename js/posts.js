@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "carrot-benefits",
+    title: "당근 효능과 먹는 법 (생당근·익힌 당근·베타카로틴 흡수)",
+    summary:
+      "당근의 영양과 효능, 생당근과 익힌 당근의 베타카로틴 흡수 차이, 하루 적정량과 과다 주의(카로틴혈증), 고르기·먹는 요령까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-17",
+    url: "/posts/carrot-benefits.html",
+    image: "",
+  },
+  {
     id: "sink-drain-odor",
     title: "싱크대 배수구 냄새 제거와 원인 (트랩·거름망·봉수)",
     summary:
