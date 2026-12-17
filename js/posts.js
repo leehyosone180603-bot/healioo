@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "bppv-vertigo",
+    title: "이석증 증상과 원인·치료 (자세 바꿀 때 핑 도는 어지럼)",
+    summary:
+      "자세를 바꿀 때 핑 도는 어지럼, 이석증(BPPV)의 증상과 원인, 에플리 등 정복술 치료와 자가 시행 주의점, 재발 예방과 진료 신호를 정리했습니다.",
+    category: "disease",
+    date: "2026-12-17",
+    url: "/posts/bppv-vertigo.html",
+    image: "",
+  },
+  {
     id: "shoulder-stretches-desk",
     title: "어깨 스트레칭, 사무실에서 뭉친 어깨 푸는 동작 (승모근·날개뼈)",
     summary:
