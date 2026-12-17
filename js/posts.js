@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "sink-drain-odor",
+    title: "싱크대 배수구 냄새 제거와 원인 (트랩·거름망·봉수)",
+    summary:
+      "설거지 후에도 나는 싱크대 배수구 냄새의 원인과 베이킹소다·과산화수소·트랩 청소 단계별 제거법, 재발 예방과 락스+산 혼합 주의점을 정리했습니다.",
+    category: "life",
+    date: "2026-12-17",
+    url: "/posts/sink-drain-odor.html",
+    image: "",
+  },
+  {
     id: "caffeine-daily-intake",
     title: "카페인 하루 섭취량 기준과 커피 몇 잔까지 (성인·임산부·청소년)",
     summary:
