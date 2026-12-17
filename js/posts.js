@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "insomnia-causes",
+    title: "불면증 원인과 생활 관리 (수면위생·수면제 주의·병원 기준)",
+    summary:
+      "불면증으로 보는 기준과 원인, 수면위생 생활 습관, 인지행동치료·수면제 주의, 병원에 가야 할 신호까지 과장 없이 정리했습니다.",
+    category: "disease",
+    date: "2026-12-17",
+    url: "/posts/insomnia-causes.html",
+    image: "",
+  },
+  {
     id: "warmup-stretching",
     title: "운동 전 스트레칭, 동적·정적 언제 할까 (워밍업·부상 예방)",
     summary:
