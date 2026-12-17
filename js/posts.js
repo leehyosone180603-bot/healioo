@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "caffeine-daily-intake",
+    title: "카페인 하루 섭취량 기준과 커피 몇 잔까지 (성인·임산부·청소년)",
+    summary:
+      "식약처 카페인 하루 섭취량 권고 기준(성인 400mg·임산부 300mg·청소년 2.5mg/kg)과 커피·에너지음료 환산, 과다 증상과 줄이는 법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-17",
+    url: "/posts/caffeine-daily-intake.html",
+    image: "",
+  },
+  {
     id: "bppv-vertigo",
     title: "이석증 증상과 원인·치료 (자세 바꿀 때 핑 도는 어지럼)",
     summary:
