@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "microwave-cleaning",
+    title: "전자레인지 청소, 힘 안 들이고 냄새·기름때 잡는 법 (레몬·식초 증기)",
+    summary:
+      "전자레인지 청소를 문지르지 않고 레몬·식초 증기로 불려 닦는 법과 회전판·문틈 부위별 요령, 냄새 제거와 금속 그릇 주의점까지 정리했습니다.",
+    category: "life",
+    date: "2026-12-17",
+    url: "/posts/microwave-cleaning.html",
+    image: "",
+  },
+  {
     id: "water-diet-weight-loss",
     title: "물 다이어트, 정말 효과 있을까 (식전 물·하루 권장량)",
     summary:
