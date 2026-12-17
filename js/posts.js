@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "diet-fruit-guide",
+    title: "다이어트 과일, 먹어도 될까 (적정량·당 낮은 과일·먹는 법)",
+    summary:
+      "다이어트 중 과일을 먹어도 되는지, 하루 적정량과 당이 낮은 과일·조심할 과일, 주스·말린 과일 등 똑똑하게 먹는 법을 정리했습니다.",
+    category: "diet",
+    date: "2026-12-17",
+    url: "/posts/diet-fruit-guide.html",
+    image: "",
+  },
+  {
     id: "microwave-cleaning",
     title: "전자레인지 청소, 힘 안 들이고 냄새·기름때 잡는 법 (레몬·식초 증기)",
     summary:
