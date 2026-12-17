@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "warmup-stretching",
+    title: "운동 전 스트레칭, 동적·정적 언제 할까 (워밍업·부상 예방)",
+    summary:
+      "운동 전 스트레칭은 동적으로, 운동 후는 정적으로 나누는 이유와 정적 스트레칭의 운동 전 주의점, 워밍업과 부상 예방 요령을 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-17",
+    url: "/posts/warmup-stretching.html",
+    image: "",
+  },
+  {
     id: "carrot-benefits",
     title: "당근 효능과 먹는 법 (생당근·익힌 당근·베타카로틴 흡수)",
     summary:
