@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "water-diet-weight-loss",
+    title: "물 다이어트, 정말 효과 있을까 (식전 물·하루 권장량)",
+    summary:
+      "물 다이어트가 실제로 효과가 있는지, 식전 물의 포만감 근거와 하루 권장량·마시는 법, 과음 주의점까지 과장 없이 정리했습니다.",
+    category: "diet",
+    date: "2026-12-17",
+    url: "/posts/water-diet-weight-loss.html",
+    image: "",
+  },
+  {
     id: "apple-benefits-storage",
     title: "사과 효능과 하루 적정량·보관법 (껍질·갈변 막기)",
     summary:
