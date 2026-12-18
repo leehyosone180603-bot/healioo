@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "winter-heating-cost",
+    title: "겨울 난방비 절약하는 법, 보일러 외출모드의 진실 (적정 온도·습도)",
+    summary:
+      "겨울 난방비를 줄이는 법 — 보일러 외출모드의 올바른 사용, 적정 실내 온도(18~20℃)·습도(40~60%), 에어캡 단열과 온수 온도 등 실전 팁을 정리했습니다.",
+    category: "life",
+    date: "2026-12-18",
+    url: "/posts/winter-heating-cost.html",
+    image: "",
+  },
+  {
     id: "green-onion-storage",
     title: "대파 보관법, 냉장·냉동으로 오래 먹는 법 (손질·소분)",
     summary:
