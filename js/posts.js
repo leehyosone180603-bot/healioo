@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "daily-sugar-limit",
+    title: "하루 당 섭취량 권장 기준과 줄이는 법 (WHO·첨가당)",
+    summary:
+      "하루 당 섭취량의 권장 기준(WHO 10%·5%)과 한국인 섭취 현황, 가당 음료 줄이기·라벨 확인 등 당을 줄이는 현실적인 방법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-18",
+    url: "/posts/daily-sugar-limit.html",
+    image: "",
+  },
+  {
     id: "dyslipidemia",
     title: "고지혈증(이상지질혈증) 증상과 원인·관리 (콜레스테롤·중성지방)",
     summary:
