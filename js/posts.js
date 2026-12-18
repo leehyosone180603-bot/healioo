@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "calf-stretches",
+    title: "종아리 스트레칭, 뭉침·붓기 푸는 동작 (오래 서는 사람)",
+    summary:
+      "오래 서거나 걸어 뭉친 종아리를 푸는 종아리 스트레칭 동작(벽·계단·폼롤러·펌프)과 효과를 높이는 요령, 통증 시 주의점을 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-18",
+    url: "/posts/calf-stretches.html",
+    image: "",
+  },
+  {
     id: "indoor-laundry-drying",
     title: "실내 빨래 빨리 말리는 법과 쉰내 예방 (겨울 건조·환기)",
     summary:
