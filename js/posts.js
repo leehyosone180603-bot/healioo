@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "dyslipidemia",
+    title: "고지혈증(이상지질혈증) 증상과 원인·관리 (콜레스테롤·중성지방)",
+    summary:
+      "고지혈증(이상지질혈증)의 개념과 증상, 원인과 검사·진단, 식사·운동 등 생활습관 관리와 스타틴 주의점까지 과장 없이 정리했습니다.",
+    category: "disease",
+    date: "2026-12-18",
+    url: "/posts/dyslipidemia.html",
+    image: "",
+  },
+  {
     id: "calf-stretches",
     title: "종아리 스트레칭, 뭉침·붓기 푸는 동작 (오래 서는 사람)",
     summary:
