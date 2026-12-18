@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "sodium-daily-limit",
+    title: "나트륨 하루 권장량과 저염 실천법 (WHO 2000mg·한국인 섭취)",
+    summary:
+      "하루 나트륨 권장량(WHO 2,000mg·국내 2,300mg)과 한국인 평균 섭취량, 국물·외식 줄이기 등 현실적인 저염 실천법, 소금과 나트륨 차이를 정리했습니다.",
+    category: "info",
+    date: "2026-12-18",
+    url: "/posts/sodium-daily-limit.html",
+    image: "",
+  },
+  {
     id: "insomnia-causes",
     title: "불면증 원인과 생활 관리 (수면위생·수면제 주의·병원 기준)",
     summary:
