@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "diet-calorie-calculation",
+    title: "다이어트 칼로리 계산법, 하루 적정 섭취 칼로리 구하는 법 (BMR·TDEE)",
+    summary:
+      "하루 적정 섭취 칼로리를 구하는 법 — 기초대사량(BMR)과 TDEE 계산, 300~500kcal 적자로 감량 목표 잡기, 하한선과 재계산 요령까지 정리했습니다.",
+    category: "diet",
+    date: "2026-12-18",
+    url: "/posts/diet-calorie-calculation.html",
+    image: "",
+  },
+  {
     id: "daily-sugar-limit",
     title: "하루 당 섭취량 권장 기준과 줄이는 법 (WHO·첨가당)",
     summary:
