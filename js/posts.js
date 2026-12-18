@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "green-onion-storage",
+    title: "대파 보관법, 냉장·냉동으로 오래 먹는 법 (손질·소분)",
+    summary:
+      "대파를 오래 먹는 보관법 — 흰 대·파란 잎 손질, 냉장(키친타월·세워서 7~10일)과 냉동(소분·식용유·용도) 요령, 버릴지 판단하는 법까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-18",
+    url: "/posts/green-onion-storage.html",
+    image: "",
+  },
+  {
     id: "post-exercise-soreness",
     title: "운동 후 근육통, 왜 생기고 어떻게 풀까 (지연성 근육통·DOMS)",
     summary:
