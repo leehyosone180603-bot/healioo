@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "diet-ramen",
+    title: "다이어트 라면 덜 찌게 먹는 법 (국물·면 양·채소·두부)",
+    summary:
+      "다이어트 중 라면을 덜 찌게 먹는 법 — 국물 남기기, 면·스프 줄이기, 면 데치기, 채소·두부 더하기와 먹는 시간 요령까지 정리했습니다.",
+    category: "diet",
+    date: "2026-12-18",
+    url: "/posts/diet-ramen.html",
+    image: "",
+  },
+  {
     id: "sodium-daily-limit",
     title: "나트륨 하루 권장량과 저염 실천법 (WHO 2000mg·한국인 섭취)",
     summary:
