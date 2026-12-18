@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "indoor-laundry-drying",
+    title: "실내 빨래 빨리 말리는 법과 쉰내 예방 (겨울 건조·환기)",
+    summary:
+      "겨울 실내 빨래를 빨리 말리는 법 — 온도·습도·공기 순환 3요소, 환기·제습·선풍기 활용, 쉰내 예방과 히터 사용 주의점까지 정리했습니다.",
+    category: "life",
+    date: "2026-12-18",
+    url: "/posts/indoor-laundry-drying.html",
+    image: "",
+  },
+  {
     id: "diet-ramen",
     title: "다이어트 라면 덜 찌게 먹는 법 (국물·면 양·채소·두부)",
     summary:
