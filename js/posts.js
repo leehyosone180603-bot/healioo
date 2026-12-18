@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "post-exercise-soreness",
+    title: "운동 후 근육통, 왜 생기고 어떻게 풀까 (지연성 근육통·DOMS)",
+    summary:
+      "운동 후 근육통(지연성 근육통·DOMS)의 원인과 회복에 도움이 되는 방법, 예방법과 진료가 필요한 위험 신호까지 근거 수준을 밝혀 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-18",
+    url: "/posts/post-exercise-soreness.html",
+    image: "",
+  },
+  {
     id: "diet-calorie-calculation",
     title: "다이어트 칼로리 계산법, 하루 적정 섭취 칼로리 구하는 법 (BMR·TDEE)",
     summary:
