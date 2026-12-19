@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "daily-water-intake",
+    title: "하루 물 섭취량, 정말 2리터 마셔야 할까 (권장량·음식 수분·과다 주의)",
+    summary:
+      "하루 물 섭취량의 권장 기준(1.5~2L)과 음식 속 수분, 갈증·소변 색으로 내 몸에 맞게 조절하는 법, 과다 섭취 위험까지 과장 없이 정리했습니다.",
+    category: "info",
+    date: "2026-12-19",
+    url: "/posts/daily-water-intake.html",
+    image: "",
+  },
+  {
     id: "hypertension",
     title: "고혈압 진단 기준과 증상·생활 관리 (혈압 수치·저염·겨울 주의)",
     summary:
