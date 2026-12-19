@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "diet-meal-plan",
+    title: "다이어트 식단 짜는 법, 접시 하나로 끼니 구성하기 (단백질·채소·탄수)",
+    summary:
+      "복잡한 계산 없이 접시 하나로 다이어트 식단을 짜는 법 — 채소 절반·단백질·복합탄수 비율과 포만감 요령, 지속 가능한 식단의 조건을 정리했습니다.",
+    category: "diet",
+    date: "2026-12-19",
+    url: "/posts/diet-meal-plan.html",
+    image: "",
+  },
+  {
     id: "optimal-sleep-hours",
     title: "적정 수면 시간, 하루 몇 시간 자야 할까 (연령별·수면의 질)",
     summary:
