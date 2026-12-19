@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "low-carb-high-fat-diet",
+    title: "저탄고지 다이어트란? 원리와 효과·부작용 (키토·주의할 점)",
+    summary:
+      "저탄고지(키토) 다이어트의 원리(케토시스)와 효과·한계, 키토 플루 등 부작용과 피해야 할 경우까지 과장 없이 균형 있게 정리했습니다.",
+    category: "diet",
+    date: "2026-12-19",
+    url: "/posts/low-carb-high-fat-diet.html",
+    image: "",
+  },
+  {
     id: "daily-water-intake",
     title: "하루 물 섭취량, 정말 2리터 마셔야 할까 (권장량·음식 수분·과다 주의)",
     summary:
