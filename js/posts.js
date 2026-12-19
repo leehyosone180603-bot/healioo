@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "cabbage-benefits-storage",
+    title: "양배추 효능과 보관법, 영양 살리는 손질·조리 (비타민·식이섬유)",
+    summary:
+      "양배추의 영양·효능과 영양 손실을 줄이는 손질·조리법, 심·겉잎을 활용한 보관법과 자른 양배추 관리까지 과장 없이 정리했습니다.",
+    category: "food",
+    date: "2026-12-19",
+    url: "/posts/cabbage-benefits-storage.html",
+    image: "",
+  },
+  {
     id: "fasted-cardio",
     title: "공복 유산소, 지방 더 빠질까 (효과·근손실·저혈당 주의)",
     summary:
