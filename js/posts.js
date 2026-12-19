@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "fasted-cardio",
+    title: "공복 유산소, 지방 더 빠질까 (효과·근손실·저혈당 주의)",
+    summary:
+      "공복 유산소가 정말 지방을 더 빼는지 근거로 따져보고, 근손실·저혈당 등 주의점과 안전하게 하는 법(30분·저강도)을 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-19",
+    url: "/posts/fasted-cardio.html",
+    image: "",
+  },
+  {
     id: "low-carb-high-fat-diet",
     title: "저탄고지 다이어트란? 원리와 효과·부작용 (키토·주의할 점)",
     summary:
