@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "clothing-stain-removal",
+    title: "옷 얼룩 제거 방법, 종류별로 빼는 법 (커피·기름·김치·볼펜·핏)",
+    summary:
+      "옷 얼룩을 종류별로 빼는 법 — 커피·기름·김치국물·볼펜·핏자국 대처와 찬물·온수를 구분하는 이유, 주의할 점까지 과장 없이 정리했습니다.",
+    category: "life",
+    date: "2026-12-19",
+    url: "/posts/clothing-stain-removal.html",
+    image: "",
+  },
+  {
     id: "cabbage-benefits-storage",
     title: "양배추 효능과 보관법, 영양 살리는 손질·조리 (비타민·식이섬유)",
     summary:
