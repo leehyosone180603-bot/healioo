@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "optimal-sleep-hours",
+    title: "적정 수면 시간, 하루 몇 시간 자야 할까 (연령별·수면의 질)",
+    summary:
+      "적정 수면 시간을 연령별로 정리하고, 수면 부족·과다의 영향과 시간만큼 중요한 수면의 질을 높이는 방법까지 과장 없이 담았습니다.",
+    category: "info",
+    date: "2026-12-19",
+    url: "/posts/optimal-sleep-hours.html",
+    image: "",
+  },
+  {
     id: "prediabetes",
     title: "당뇨 전단계(공복혈당장애) 기준과 관리 (혈당 수치·생활습관)",
     summary:
