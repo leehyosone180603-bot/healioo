@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "prediabetes",
+    title: "당뇨 전단계(공복혈당장애) 기준과 관리 (혈당 수치·생활습관)",
+    summary:
+      "당뇨 전단계(공복혈당장애·내당능장애)의 진단 기준 수치와 증상이 없는 특징, 체중·운동·식사 등 생활습관 관리를 과장 없이 정리했습니다.",
+    category: "disease",
+    date: "2026-12-19",
+    url: "/posts/prediabetes.html",
+    image: "",
+  },
+  {
     id: "clothing-stain-removal",
     title: "옷 얼룩 제거 방법, 종류별로 빼는 법 (커피·기름·김치·볼펜·핏)",
     summary:
