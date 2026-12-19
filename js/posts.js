@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "hypertension",
+    title: "고혈압 진단 기준과 증상·생활 관리 (혈압 수치·저염·겨울 주의)",
+    summary:
+      "고혈압의 진단 기준(140/90)과 혈압 수치 분류표, 증상이 없는 특징과 겨울철 주의, 저염·운동 등 생활 관리를 과장 없이 정리했습니다.",
+    category: "disease",
+    date: "2026-12-19",
+    url: "/posts/hypertension.html",
+    image: "",
+  },
+  {
     id: "winter-heating-cost",
     title: "겨울 난방비 절약하는 법, 보일러 외출모드의 진실 (적정 온도·습도)",
     summary:
