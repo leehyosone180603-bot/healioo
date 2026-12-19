@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "knee-strengthening",
+    title: "무릎 강화 운동, 통증 줄이는 저충격 동작 (대퇴사두근·벽 스쿼트)",
+    summary:
+      "무릎에 부담을 덜 주며 다리 힘을 기르는 무릎 강화 운동 — 대퇴사두근·둔근의 역할과 저충격 동작, 안전하게 하는 요령을 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-19",
+    url: "/posts/knee-strengthening.html",
+    image: "",
+  },
+  {
     id: "diet-meal-plan",
     title: "다이어트 식단 짜는 법, 접시 하나로 끼니 구성하기 (단백질·채소·탄수)",
     summary:
