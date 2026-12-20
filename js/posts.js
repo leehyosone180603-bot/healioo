@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "avocado-ripening-storage",
+    title: "아보카도 후숙과 고르는 법, 갈변 막는 보관까지 (사과·레몬즙)",
+    summary:
+      "아보카도를 고르고 후숙하고 보관하는 법 — 손으로 익음 확인, 상온 후숙과 사과·바나나 활용, 자른 뒤 갈변 막는 요령까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-20",
+    url: "/posts/avocado-ripening-storage.html",
+    image: "",
+  },
+  {
     id: "knee-strengthening",
     title: "무릎 강화 운동, 통증 줄이는 저충격 동작 (대퇴사두근·벽 스쿼트)",
     summary:
