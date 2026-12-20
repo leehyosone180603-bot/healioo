@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "garlic-benefits-storage",
+    title: "마늘 효능과 보관법, 생마늘·다진 마늘 오래 쓰기 (알리신·싹·곰팡이)",
+    summary:
+      "마늘의 효능(알리신)과 생·익힌 마늘 차이, 통마늘·깐마늘·다진 마늘 보관법, 싹·변색·곰팡이 판단까지 과장 없이 정리했습니다.",
+    category: "food",
+    date: "2026-12-20",
+    url: "/posts/garlic-benefits-storage.html",
+    image: "",
+  },
+  {
     id: "exercise-frequency",
     title: "운동 빈도, 주 몇 번 얼마나 해야 할까 (WHO 유산소·근력 기준)",
     summary:
