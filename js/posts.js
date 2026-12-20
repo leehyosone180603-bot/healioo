@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "nonstick-pan-care",
+    title: "프라이팬 코팅 오래 쓰는 법과 교체 시기 (불 세기·도구·세척)",
+    summary:
+      "코팅 프라이팬을 오래 쓰는 법 — 불 세기·도구·세척 습관과 산성 음식 주의, 새 팬 길들이기와 식약처 교체 기준까지 정리했습니다.",
+    category: "life",
+    date: "2026-12-20",
+    url: "/posts/nonstick-pan-care.html",
+    image: "",
+  },
+  {
     id: "garlic-benefits-storage",
     title: "마늘 효능과 보관법, 생마늘·다진 마늘 오래 쓰기 (알리신·싹·곰팡이)",
     summary:
