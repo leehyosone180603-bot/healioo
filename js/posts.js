@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "exercise-frequency",
+    title: "운동 빈도, 주 몇 번 얼마나 해야 할까 (WHO 유산소·근력 기준)",
+    summary:
+      "운동 빈도의 기준을 WHO 권장량(유산소 주 150~300분·근력 2회)으로 정리하고, 나눠 하기·휴식일·초보 시작법까지 담았습니다.",
+    category: "exercise",
+    date: "2026-12-20",
+    url: "/posts/exercise-frequency.html",
+    image: "",
+  },
+  {
     id: "diet-snacks",
     title: "다이어트 간식 추천과 고르는 법 (포만감·저칼로리·양 조절)",
     summary:
