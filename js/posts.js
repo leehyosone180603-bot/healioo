@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "car-windshield-frost",
+    title: "자동차 성에 제거하는 법, 겨울 앞유리 빨리 녹이기 (히터·스크레이퍼)",
+    summary:
+      "자동차 앞유리 성에를 안전하게 제거하는 법 — 뜨거운 물 금지, 디프로스트·겨울용 워셔액·전용 스크레이퍼 활용과 커버 등 예방법을 정리했습니다.",
+    category: "life",
+    date: "2026-12-20",
+    url: "/posts/car-windshield-frost.html",
+    image: "",
+  },
+  {
     id: "avocado-ripening-storage",
     title: "아보카도 후숙과 고르는 법, 갈변 막는 보관까지 (사과·레몬즙)",
     summary:
