@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "vitamin-d-deficiency",
+    title: "비타민D 결핍, 겨울에 특히 조심 (증상·햇빛·음식·보충제)",
+    summary:
+      "비타민D 결핍이 겨울에 잘 생기는 이유와 비특이적 증상, 햇빛·음식·보충제로 채우는 법과 과잉 주의까지 과장 없이 정리했습니다.",
+    category: "info",
+    date: "2026-12-20",
+    url: "/posts/vitamin-d-deficiency.html",
+    image: "",
+  },
+  {
     id: "osteoporosis",
     title: "골다공증 원인과 골밀도 검사, 예방·관리법 (T점수·칼슘·낙상)",
     summary:
