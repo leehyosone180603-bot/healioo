@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "urinary-stones",
+    title: "요로결석 증상과 예방법, 재발 막는 수분 관리 (옆구리 통증·혈뇨)",
+    summary:
+      "요로결석의 증상과 수분 부족 등 원인, 물·식습관으로 예방하는 법과 재발 관리, 치료 방향까지 과장 없이 정리했습니다.",
+    category: "disease",
+    date: "2026-12-20",
+    url: "/posts/urinary-stones.html",
+    image: "",
+  },
+  {
     id: "nonstick-pan-care",
     title: "프라이팬 코팅 오래 쓰는 법과 교체 시기 (불 세기·도구·세척)",
     summary:
