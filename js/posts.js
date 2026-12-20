@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "diet-snacks",
+    title: "다이어트 간식 추천과 고르는 법 (포만감·저칼로리·양 조절)",
+    summary:
+      "다이어트 간식을 포만감·저칼로리 기준으로 고르는 법과 주의할 간식, 양 조절 요령까지 과장 없이 정리했습니다.",
+    category: "diet",
+    date: "2026-12-20",
+    url: "/posts/diet-snacks.html",
+    image: "",
+  },
+  {
     id: "vitamin-d-deficiency",
     title: "비타민D 결핍, 겨울에 특히 조심 (증상·햇빛·음식·보충제)",
     summary:
