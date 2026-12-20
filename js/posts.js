@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "osteoporosis",
+    title: "골다공증 원인과 골밀도 검사, 예방·관리법 (T점수·칼슘·낙상)",
+    summary:
+      "골다공증의 개념과 골밀도 T점수 기준, 폐경 등 위험인자, 칼슘·비타민D·운동과 겨울 낙상 예방까지 과장 없이 정리했습니다.",
+    category: "disease",
+    date: "2026-12-20",
+    url: "/posts/osteoporosis.html",
+    image: "",
+  },
+  {
     id: "car-windshield-frost",
     title: "자동차 성에 제거하는 법, 겨울 앞유리 빨리 녹이기 (히터·스크레이퍼)",
     summary:
