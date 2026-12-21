@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "probiotics-guide",
+    title: "유산균 고르는 법, 보장균수·균주 확인하기 (프로바이오틱스)",
+    summary:
+      "유산균(프로바이오틱스)을 고르는 법 — 보장균수(CFU)와 균주 구성, 인증 확인과 보관·복용 요령, 건강기능식품으로서의 한계를 정리했습니다.",
+    category: "info",
+    date: "2026-12-21",
+    url: "/posts/probiotics-guide.html",
+    image: "",
+  },
+  {
     id: "urinary-stones",
     title: "요로결석 증상과 예방법, 재발 막는 수분 관리 (옆구리 통증·혈뇨)",
     summary:
