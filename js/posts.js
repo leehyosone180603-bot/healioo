@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "low-gi-foods",
+    title: "저GI 음식이란? 혈당지수 낮은 음식과 다이어트 활용 (GI·GL)",
+    summary:
+      "저GI(혈당지수 낮은) 음식의 개념과 GL(혈당부하)의 보완, GI만 믿으면 안 되는 이유와 다이어트에 똑똑하게 쓰는 법을 정리했습니다.",
+    category: "diet",
+    date: "2026-12-21",
+    url: "/posts/low-gi-foods.html",
+    image: "",
+  },
+  {
     id: "probiotics-guide",
     title: "유산균 고르는 법, 보장균수·균주 확인하기 (프로바이오틱스)",
     summary:
