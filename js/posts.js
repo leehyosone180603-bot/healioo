@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "ginger-benefits-storage",
+    title: "생강 효능과 보관법, 생강차 제대로 즐기기 (진저롤·주의점)",
+    summary:
+      "생강의 효능을 근거 수준에 맞춰 정리하고(메스꺼움·엇갈리는 영역), 냉장 물 보관 등 보관법과 출혈 위험 등 섭취 주의점을 담았습니다.",
+    category: "food",
+    date: "2026-12-21",
+    url: "/posts/ginger-benefits-storage.html",
+    image: "",
+  },
+  {
     id: "ankle-strengthening",
     title: "발목 강화 운동과 균형 훈련, 접질림 예방법 (밴드·한 발 서기)",
     summary:
