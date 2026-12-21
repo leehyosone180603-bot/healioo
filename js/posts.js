@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "sinusitis",
+    title: "축농증(부비동염) 증상과 감기와 차이, 생활 관리 (코막힘·누런 콧물)",
+    summary:
+      "축농증(부비동염)의 증상과 감기·비염과의 차이, 원인과 진료가 필요한 신호, 코 세척 등 생활 관리를 과장 없이 정리했습니다.",
+    category: "disease",
+    date: "2026-12-21",
+    url: "/posts/sinusitis.html",
+    image: "",
+  },
+  {
     id: "window-cleaning",
     title: "유리창 자국 없이 닦는 법, 대청소 요령 (극세사·스퀴지·시간대)",
     summary:
