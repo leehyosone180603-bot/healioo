@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "window-cleaning",
+    title: "유리창 자국 없이 닦는 법, 대청소 요령 (극세사·스퀴지·시간대)",
+    summary:
+      "유리창을 자국 없이 닦는 법 — 먼지 털기·세제 소량·스퀴지·극세사 순서와 신문지 대신 극세사, 시간대와 식초 활용까지 정리했습니다.",
+    category: "life",
+    date: "2026-12-21",
+    url: "/posts/window-cleaning.html",
+    image: "",
+  },
+  {
     id: "ginger-benefits-storage",
     title: "생강 효능과 보관법, 생강차 제대로 즐기기 (진저롤·주의점)",
     summary:
