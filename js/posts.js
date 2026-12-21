@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "ankle-strengthening",
+    title: "발목 강화 운동과 균형 훈련, 접질림 예방법 (밴드·한 발 서기)",
+    summary:
+      "발목 강화 운동과 균형 훈련으로 접질림을 예방하는 법 — 단계별 동작과 밴드·한 발 서기, 보호대·운동 재개 주의점을 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-21",
+    url: "/posts/ankle-strengthening.html",
+    image: "",
+  },
+  {
     id: "low-gi-foods",
     title: "저GI 음식이란? 혈당지수 낮은 음식과 다이어트 활용 (GI·GL)",
     summary:
