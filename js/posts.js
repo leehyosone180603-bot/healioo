@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "omega3-guide",
+    title: "오메가3 효능과 고르는 법, EPA·DHA 함량 확인하기 (섭취량·주의)",
+    summary:
+      "오메가3(EPA·DHA)의 효능을 근거 수준에 맞춰 정리하고, 실제 함량·원료 확인법과 섭취량·산패·출혈 등 주의점을 담았습니다.",
+    category: "info",
+    date: "2026-12-21",
+    url: "/posts/omega3-guide.html",
+    image: "",
+  },
+  {
     id: "sinusitis",
     title: "축농증(부비동염) 증상과 감기와 차이, 생활 관리 (코막힘·누런 콧물)",
     summary:
