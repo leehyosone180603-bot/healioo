@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "konjac-diet",
+    title: "곤약 다이어트, 밥 대신 먹어도 될까 (칼로리·글루코만난·주의점)",
+    summary:
+      "곤약이 다이어트 식품으로 꼽히는 이유(낮은 칼로리·글루코만난 포만감)와 올바른 먹는 법, 과다 섭취·곤약만 먹기의 위험을 과장 없이 정리했습니다.",
+    category: "diet",
+    date: "2026-12-23",
+    url: "/posts/konjac-diet.html",
+    image: "",
+  },
+  {
     id: "cooldown-stretching",
     title: "정리운동(쿨다운) 왜 해야 할까, 제대로 하는 법 (심박·어지럼 관리)",
     summary:
