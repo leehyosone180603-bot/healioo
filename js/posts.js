@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "gallstones",
+    title: "담석 증상과 원인, 수술 기준 (쓸개돌·무증상·담낭절제)",
+    summary:
+      "담석(쓸개돌)의 증상과 종류·원인, 무증상일 때의 경과 관찰과 수술을 고려하는 기준, 급격한 다이어트 등 위험요인을 자료에 근거해 정리했습니다.",
+    category: "disease",
+    date: "2026-12-23",
+    url: "/posts/gallstones.html",
+    image: "",
+  },
+  {
     id: "padding-jacket-washing-storage",
     title: "패딩 세탁법과 보관법, 집에서 빨고 솜 살리기 (중성세제·탈수·압축 주의)",
     summary:
