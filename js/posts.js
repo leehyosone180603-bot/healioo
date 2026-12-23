@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "cooldown-stretching",
+    title: "정리운동(쿨다운) 왜 해야 할까, 제대로 하는 법 (심박·어지럼 관리)",
+    summary:
+      "운동 후 정리운동(쿨다운)이 실제로 하는 일(심박·혈압 안정)과 5~10분 방법, 근육통·부상 예방에 대한 엇갈리는 근거를 과장 없이 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-23",
+    url: "/posts/cooldown-stretching.html",
+    image: "",
+  },
+  {
     id: "omega3-guide",
     title: "오메가3 효능과 고르는 법, EPA·DHA 함량 확인하기 (섭취량·주의)",
     summary:
