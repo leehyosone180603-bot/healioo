@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "tomato-storage",
+    title: "토마토 보관법, 실온과 냉장 언제 쓸까 (익은 정도·꼭지·후숙)",
+    summary:
+      "토마토 보관법을 익은 정도와 계절로 나눠 정리했습니다 — 덜 익으면 실온 후숙, 완숙·여름은 냉장, 꼭지 손질과 보관 기간 수치의 자료 차이까지.",
+    category: "food",
+    date: "2026-12-23",
+    url: "/posts/tomato-storage.html",
+    image: "",
+  },
+  {
     id: "konjac-diet",
     title: "곤약 다이어트, 밥 대신 먹어도 될까 (칼로리·글루코만난·주의점)",
     summary:
