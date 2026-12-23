@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "padding-jacket-washing-storage",
+    title: "패딩 세탁법과 보관법, 집에서 빨고 솜 살리기 (중성세제·탈수·압축 주의)",
+    summary:
+      "패딩을 집에서 세탁하는 법(라벨·중성세제·짧은 탈수)과 저온 통풍 건조·솜 복원, 압축팩을 피하는 보관법을 자료 차이까지 과장 없이 정리했습니다.",
+    category: "life",
+    date: "2026-12-23",
+    url: "/posts/padding-jacket-washing-storage.html",
+    image: "",
+  },
+  {
     id: "tomato-storage",
     title: "토마토 보관법, 실온과 냉장 언제 쓸까 (익은 정도·꼭지·후숙)",
     summary:
