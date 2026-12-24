@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "hiit-interval-training-beginner",
+    title: "인터벌 트레이닝(HIIT) 초보 가이드, 짧고 강하게 (20초·주1~2회·주의)",
+    summary:
+      "초보자를 위한 인터벌 트레이닝(HIIT) 시작법 — 20초 운동·10초 휴식 같은 짧은 구간, 주 1~2회, 맨몸 동작, 강도 감각과 시작 전 주의사항을 과장 없이 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-24",
+    url: "/posts/hiit-interval-training-beginner.html",
+    image: "",
+  },
+  {
     id: "vitamin-c-guide",
     title: "비타민C 효능과 하루 권장량, 고용량의 진실 (과다·약 상호작용)",
     summary:
