@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "brown-rice-diet",
+    title: "현미밥 다이어트, 흰쌀밥과 뭔가 다를까 (식이섬유·혈당·주의점)",
+    summary:
+      "현미밥 다이어트가 흰쌀밥과 다른 점(식이섬유·혈당지수)과 과장 걸러 보는 법, 섞어 짓기·불리기 등 먹는 법과 소화·신장 주의점을 정리했습니다.",
+    category: "diet",
+    date: "2026-12-24",
+    url: "/posts/brown-rice-diet.html",
+    image: "",
+  },
+  {
     id: "kegel-exercise",
     title: "케겔 운동 효과와 바른 방법, 흔한 실수 (골반저근·요실금)",
     summary:
