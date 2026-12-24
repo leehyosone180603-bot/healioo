@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "food-waste-odor",
+    title: "음식물 쓰레기 냄새 없애는 법 (물기·밀폐·베이킹소다·초파리)",
+    summary:
+      "음식물 쓰레기 냄새 없애는 법 — 수분 제거·밀폐가 먼저, 베이킹소다·식초 탈취와 통·배수구 세척, 냉동 보관·초파리 주의점을 과장 없이 정리했습니다.",
+    category: "life",
+    date: "2026-12-24",
+    url: "/posts/food-waste-odor.html",
+    image: "",
+  },
+  {
     id: "mushroom-storage",
     title: "버섯 보관법, 씻지 말고 종이봉투에 (냉장·냉동·상한 버섯 구별)",
     summary:
