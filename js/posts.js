@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "vitamin-c-guide",
+    title: "비타민C 효능과 하루 권장량, 고용량의 진실 (과다·약 상호작용)",
+    summary:
+      "비타민C의 효능(근거 수준)과 하루 권장량·상한선, 고용량·메가도스 논란, 과다 복용 부작용과 약 상호작용, 식품·보충제 선택을 과장 없이 정리했습니다.",
+    category: "info",
+    date: "2026-12-24",
+    url: "/posts/vitamin-c-guide.html",
+    image: "",
+  },
+  {
     id: "gallstones",
     title: "담석 증상과 원인, 수술 기준 (쓸개돌·무증상·담낭절제)",
     summary:
