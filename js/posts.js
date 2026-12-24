@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "meal-order-diet",
+    title: "거꾸로 식사법, 먹는 순서만 바꿔도 될까 (채소·단백질·탄수)",
+    summary:
+      "거꾸로 식사법(채소→단백질→탄수화물)이 식후 혈당·포만감에 주는 영향과 체중 감량 근거의 한계, 현실적인 실천법을 과장 없이 정리했습니다.",
+    category: "diet",
+    date: "2026-12-24",
+    url: "/posts/meal-order-diet.html",
+    image: "",
+  },
+  {
     id: "hiit-interval-training-beginner",
     title: "인터벌 트레이닝(HIIT) 초보 가이드, 짧고 강하게 (20초·주1~2회·주의)",
     summary:
