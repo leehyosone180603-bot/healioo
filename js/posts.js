@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "mushroom-storage",
+    title: "버섯 보관법, 씻지 말고 종이봉투에 (냉장·냉동·상한 버섯 구별)",
+    summary:
+      "버섯 보관법 — 씻지 않고 마른 채 종이봉투에 냉장하는 기본, 비닐 밀봉을 피하는 이유, 보관 기간과 냉동·상한 버섯 구별법을 과장 없이 정리했습니다.",
+    category: "food",
+    date: "2026-12-24",
+    url: "/posts/mushroom-storage.html",
+    image: "",
+  },
+  {
     id: "meal-order-diet",
     title: "거꾸로 식사법, 먹는 순서만 바꿔도 될까 (채소·단백질·탄수)",
     summary:
