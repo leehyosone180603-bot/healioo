@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "magnesium-guide",
+    title: "마그네슘 효능과 결핍 증상, 고르는 법 (종류·권장량·과다 주의)",
+    summary:
+      "마그네슘의 몸속 역할과 결핍 증상, 하루 권장량, 글리시네이트·산화 등 보충제 종류별 특징과 과다·주의점을 근거 수준까지 과장 없이 정리했습니다.",
+    category: "info",
+    date: "2026-12-24",
+    url: "/posts/magnesium-guide.html",
+    image: "",
+  },
+  {
     id: "low-blood-pressure",
     title: "저혈압 증상과 기준 수치, 기립성 저혈압 관리 (고혈압과 차이)",
     summary:
