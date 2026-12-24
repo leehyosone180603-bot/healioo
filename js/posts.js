@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "kegel-exercise",
+    title: "케겔 운동 효과와 바른 방법, 흔한 실수 (골반저근·요실금)",
+    summary:
+      "케겔 운동(골반저근)의 효과와 근거 수준, 바르게 하는 법과 횟수·기간, 엉뚱한 근육·배뇨 중 반복 같은 흔한 실수와 주의점을 과장 없이 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-24",
+    url: "/posts/kegel-exercise.html",
+    image: "",
+  },
+  {
     id: "magnesium-guide",
     title: "마그네슘 효능과 결핍 증상, 고르는 법 (종류·권장량·과다 주의)",
     summary:
