@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "bean-sprouts-storage",
+    title: "콩나물 효능과 보관법, 오래 신선하게 (비타민C·숙취 오해·상한 구별)",
+    summary:
+      "콩나물의 영양(발아 비타민C)과 숙취 오해, 물에 담가/물기 닦아 냉장하는 보관법과 기간, 상한 콩나물 구별·가열 시 비타민C 손실까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-24",
+    url: "/posts/bean-sprouts-storage.html",
+    image: "",
+  },
+  {
     id: "brown-rice-diet",
     title: "현미밥 다이어트, 흰쌀밥과 뭔가 다를까 (식이섬유·혈당·주의점)",
     summary:
