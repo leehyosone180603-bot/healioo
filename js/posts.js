@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "low-blood-pressure",
+    title: "저혈압 증상과 기준 수치, 기립성 저혈압 관리 (고혈압과 차이)",
+    summary:
+      "저혈압의 기준 수치와 증상·위험, 고혈압과의 차이, 일어설 때 어지러운 기립성 저혈압의 원인과 생활 관리를 자료에 근거해 과장 없이 정리했습니다.",
+    category: "disease",
+    date: "2026-12-24",
+    url: "/posts/low-blood-pressure.html",
+    image: "",
+  },
+  {
     id: "food-waste-odor",
     title: "음식물 쓰레기 냄새 없애는 법 (물기·밀폐·베이킹소다·초파리)",
     summary:
