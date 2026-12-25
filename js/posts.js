@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "milk-thistle-benefits",
+    title: "밀크씨슬 효능과 실리마린, 간 건강에 정말? (권장량·근거·주의)",
+    summary:
+      "밀크씨슬 효능과 실리마린의 근거 수준, 식약처 하루 130mg 기준과 흡수율, 약물 상호작용·고용량 주의점을 건강기능식품 관점에서 과장 없이 정리했습니다.",
+    category: "info",
+    date: "2026-12-25",
+    url: "/posts/milk-thistle-benefits.html",
+    image: "",
+  },
+  {
     id: "conjunctivitis-symptoms",
     title: "결막염 증상과 종류, 바이러스성·세균성·알레르기성 구별 (전염·예방)",
     summary:
