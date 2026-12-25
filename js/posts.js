@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "athletes-foot",
+    title: "무좀 증상과 종류, 재발 막는 관리법 (지간형·물집·발톱 무좀)",
+    summary:
+      "무좀 증상과 세 가지 종류(지간형·소수포형·각화형), 전염 경로와 습진과의 구별, 항진균제 사용·발 말리기 등 재발을 줄이는 관리법을 정리했습니다.",
+    category: "disease",
+    date: "2026-12-25",
+    url: "/posts/athletes-foot.html",
+    image: "",
+  },
+  {
     id: "sneaker-washing",
     title: "운동화 세탁 방법, 소재별로 빠는 법 (메시·캔버스·가죽·건조)",
     summary:
