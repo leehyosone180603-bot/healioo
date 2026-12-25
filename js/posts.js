@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "collagen-benefits",
+    title: "콜라겐 효능과 근거, 먹는 콜라겐 진짜 효과 있을까 (저분자·식약처 인정 범위)",
+    summary:
+      "콜라겐 효능과 식약처가 인정한 기능성 범위(피부 보습·자외선 손상 완화), 저분자 콜라겐의 근거 수준과 고르는 법, 과장 광고 걸러 보는 법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-25",
+    url: "/posts/collagen-benefits.html",
+    image: "",
+  },
+  {
     id: "athletes-foot",
     title: "무좀 증상과 종류, 재발 막는 관리법 (지간형·물집·발톱 무좀)",
     summary:
