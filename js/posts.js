@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "hamstring-stretch",
+    title: "햄스트링 스트레칭, 뒤허벅지 뻣뻣함 푸는 동작과 요령 (오래 앉는 사람)",
+    summary:
+      "햄스트링 스트레칭이 필요한 이유와 집에서 하는 기본 동작(앉아서·서서), 반동 금지·호흡 등 다치지 않게 하는 요령을 과장 없이 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-25",
+    url: "/posts/hamstring-stretch.html",
+    image: "",
+  },
+  {
     id: "milk-thistle-benefits",
     title: "밀크씨슬 효능과 실리마린, 간 건강에 정말? (권장량·근거·주의)",
     summary:
