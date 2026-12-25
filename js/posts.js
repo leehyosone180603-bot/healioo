@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "oatmeal-diet",
+    title: "오트밀 다이어트, 정말 살 빠질까 (베타글루칸·종류·먹는 법)",
+    summary:
+      "오트밀 다이어트의 원리(베타글루칸 포만감)와 오해, 스틸컷·롤드 오트 등 종류 고르기와 단백질 더해 먹는 법, 과장 걸러 보는 법을 정리했습니다.",
+    category: "diet",
+    date: "2026-12-25",
+    url: "/posts/oatmeal-diet.html",
+    image: "",
+  },
+  {
     id: "hamstring-stretch",
     title: "햄스트링 스트레칭, 뒤허벅지 뻣뻣함 푸는 동작과 요령 (오래 앉는 사람)",
     summary:
