@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "conjunctivitis-symptoms",
+    title: "결막염 증상과 종류, 바이러스성·세균성·알레르기성 구별 (전염·예방)",
+    summary:
+      "결막염 증상과 종류(바이러스성·세균성·알레르기성) 구별, 전염성과 자연 경과, 손 위생·눈 비비지 않기 등 집에서의 관리와 예방법을 정리했습니다.",
+    category: "disease",
+    date: "2026-12-25",
+    url: "/posts/conjunctivitis-symptoms.html",
+    image: "",
+  },
+  {
     id: "kitchen-grease-cleaning",
     title: "주방 기름때 제거, 가스레인지·후드 불려서 닦기 (베이킹소다·과탄산소다·안전)",
     summary:
