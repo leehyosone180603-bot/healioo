@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "sneaker-washing",
+    title: "운동화 세탁 방법, 소재별로 빠는 법 (메시·캔버스·가죽·건조)",
+    summary:
+      "운동화 세탁 방법을 소재별로 정리 — 메시·캔버스 손세탁, 가죽·스웨이드는 닦아 관리, 세탁기 운동화 코스·세탁망, 그늘 건조와 황변 예방까지.",
+    category: "life",
+    date: "2026-12-25",
+    url: "/posts/sneaker-washing.html",
+    image: "",
+  },
+  {
     id: "oatmeal-diet",
     title: "오트밀 다이어트, 정말 살 빠질까 (베타글루칸·종류·먹는 법)",
     summary:
