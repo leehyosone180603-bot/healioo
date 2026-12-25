@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "kitchen-grease-cleaning",
+    title: "주방 기름때 제거, 가스레인지·후드 불려서 닦기 (베이킹소다·과탄산소다·안전)",
+    summary:
+      "가스레인지·주방 후드 기름때 제거 방법 — 베이킹소다·과탄산소다로 불려 녹이기, 상판·화구 닦기, 세제 혼합 금지 등 안전 수칙을 정리했습니다.",
+    category: "life",
+    date: "2026-12-25",
+    url: "/posts/kitchen-grease-cleaning.html",
+    image: "",
+  },
+  {
     id: "bean-sprouts-storage",
     title: "콩나물 효능과 보관법, 오래 신선하게 (비타민C·숙취 오해·상한 구별)",
     summary:
