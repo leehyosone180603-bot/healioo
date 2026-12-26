@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "chicken-breast-diet",
+    title: "닭가슴살 다이어트, 질리지 않고 균형 있게 (단백질량·나트륨·대안)",
+    summary:
+      "닭가슴살 다이어트의 장점(고단백·포만감)과 하루 단백질 기준, 닭가슴살만 먹을 때의 문제와 질리지 않게 균형 있게 먹는 법·가공 제품 나트륨 주의를 정리했습니다.",
+    category: "diet",
+    date: "2026-12-26",
+    url: "/posts/chicken-breast-diet.html",
+    image: "",
+  },
+  {
     id: "running-for-beginners",
     title: "달리기 초보 시작법, 걷뛰기부터 다치지 않게 (속도·호흡·10% 규칙)",
     summary:
