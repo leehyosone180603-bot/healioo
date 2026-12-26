@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "sweater-pilling-care",
+    title: "니트 보풀 제거와 관리법, 덜 생기게 세탁·보관까지 (보풀제거기·울코스)",
+    summary:
+      "니트 보풀이 생기는 이유(마찰)와 전동 보풀제거기 등 안전하게 제거하는 법, 뒤집어 울 코스로 빨고 평평하게 말려 접어 두는 세탁·보관법을 정리했습니다.",
+    category: "life",
+    date: "2026-12-26",
+    url: "/posts/sweater-pilling-care.html",
+    image: "",
+  },
+  {
     id: "blueberry-benefits",
     title: "블루베리 효능과 눈 건강 근거, 하루 적정량·보관법 (안토시아닌·냉동)",
     summary:
