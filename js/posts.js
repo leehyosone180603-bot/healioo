@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "running-for-beginners",
+    title: "달리기 초보 시작법, 걷뛰기부터 다치지 않게 (속도·호흡·10% 규칙)",
+    summary:
+      "달리기 초보가 다치지 않고 시작하는 법 — 걷뛰기 루틴과 주 3회, 대화 가능한 속도와 호흡, 준비운동·신발·10% 규칙 등 부상 예방을 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-26",
+    url: "/posts/running-for-beginners.html",
+    image: "",
+  },
+  {
     id: "collagen-benefits",
     title: "콜라겐 효능과 근거, 먹는 콜라겐 진짜 효과 있을까 (저분자·식약처 인정 범위)",
     summary:
