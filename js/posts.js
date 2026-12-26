@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "blueberry-benefits",
+    title: "블루베리 효능과 눈 건강 근거, 하루 적정량·보관법 (안토시아닌·냉동)",
+    summary:
+      "블루베리 효능(안토시아닌·항산화)과 눈 건강 주장의 근거 수준, 하루 적정량과 당류 주의, 냉동과 생과의 차이·씻지 않고 냉동하는 보관법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-26",
+    url: "/posts/blueberry-benefits.html",
+    image: "",
+  },
+  {
     id: "chicken-breast-diet",
     title: "닭가슴살 다이어트, 질리지 않고 균형 있게 (단백질량·나트륨·대안)",
     summary:
