@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "zinc-benefits",
+    title: "아연 효능과 결핍 증상, 하루 권장량·과다 주의 (면역·미각·구리)",
+    summary:
+      "아연 효능(면역·상처·감기 기간)과 결핍 증상·부족하기 쉬운 사람, 하루 권장량과 과다 주의(구리 흡수 방해), 음식으로 채우는 법을 과장 없이 정리했습니다.",
+    category: "info",
+    date: "2026-12-26",
+    url: "/posts/zinc-benefits.html",
+    image: "",
+  },
+  {
     id: "sweater-pilling-care",
     title: "니트 보풀 제거와 관리법, 덜 생기게 세탁·보관까지 (보풀제거기·울코스)",
     summary:
