@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "gum-disease",
+    title: "잇몸병 증상과 치은염 차이, 생활 관리 (잇몸 출혈·치석·스케일링)",
+    summary:
+      "잇몸병 증상과 치은염·치주염의 차이, 치태·치석이 원인이 되는 과정, 올바른 칫솔질과 스케일링 주기·병원에 가야 할 때를 과장 없이 정리했습니다.",
+    category: "disease",
+    date: "2026-12-27",
+    url: "/posts/gum-disease.html",
+    image: "",
+  },
+  {
     id: "frozen-pipe-prevention",
     title: "수도 동파 예방법과 얼었을 때 녹이는 법 (계량기·배관·보일러)",
     summary:
