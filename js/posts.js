@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "frozen-pipe-prevention",
+    title: "수도 동파 예방법과 얼었을 때 녹이는 법 (계량기·배관·보일러)",
+    summary:
+      "수도 동파가 잘 생기는 곳(계량기·노출 배관)과 보온·물 흐르게 두기·보일러 외출 기능 등 예방법, 얼었을 때 따뜻한 물수건으로 안전하게 녹이는 법과 신고 요령을 정리했습니다.",
+    category: "life",
+    date: "2026-12-27",
+    url: "/posts/frozen-pipe-prevention.html",
+    image: "",
+  },
+  {
     id: "persimmon-benefits",
     title: "감 효능과 먹을 때 주의, 단감·홍시·곶감 차이 (비타민C·탄닌·보관)",
     summary:
