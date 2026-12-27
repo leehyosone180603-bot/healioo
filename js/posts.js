@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "sweet-potato-diet",
+    title: "고구마 다이어트, 밥 대신 괜찮을까 (찐·군고구마 차이·먹는 법)",
+    summary:
+      "고구마 다이어트의 장점(식이섬유·포만감)과 칼로리 주의, 찐·군고구마와 밤·호박고구마 차이, 밥을 전부 대체하지 않고 단백질과 함께 먹는 법을 과장 없이 정리했습니다.",
+    category: "diet",
+    date: "2026-12-27",
+    url: "/posts/sweet-potato-diet.html",
+    image: "",
+  },
+  {
     id: "sit-up-guide",
     title: "윗몸일으키기 효과와 바른 자세, 허리 안 아프게 (하프 크런치·뱃살 오해)",
     summary:
