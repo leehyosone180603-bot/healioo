@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "persimmon-benefits",
+    title: "감 효능과 먹을 때 주의, 단감·홍시·곶감 차이 (비타민C·탄닌·보관)",
+    summary:
+      "감 효능(비타민C·베타카로틴)과 근거 수준, 단감·홍시·곶감 차이와 보관법, 과식 시 위석·변비·철분·당 등 먹을 때 주의할 점과 하루 적정량을 과장 없이 정리했습니다.",
+    category: "food",
+    date: "2026-12-27",
+    url: "/posts/persimmon-benefits.html",
+    image: "",
+  },
+  {
     id: "sweet-potato-diet",
     title: "고구마 다이어트, 밥 대신 괜찮을까 (찐·군고구마 차이·먹는 법)",
     summary:
