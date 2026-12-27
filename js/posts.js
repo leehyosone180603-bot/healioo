@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "sit-up-guide",
+    title: "윗몸일으키기 효과와 바른 자세, 허리 안 아프게 (하프 크런치·뱃살 오해)",
+    summary:
+      "윗몸일으키기 효과와 뱃살 감량 오해(스팟 감량), 허리에 부담이 가는 이유와 하프 크런치 대안, 반동 없이 바르게 하는 자세와 횟수를 과장 없이 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-27",
+    url: "/posts/sit-up-guide.html",
+    image: "",
+  },
+  {
     id: "zinc-benefits",
     title: "아연 효능과 결핍 증상, 하루 권장량·과다 주의 (면역·미각·구리)",
     summary:
