@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "sleep-apnea-symptoms",
+    title: "수면무호흡증 증상과 코골이 차이, 자가 점검·진단 (주간졸림·수면다원검사·양압기)",
+    summary:
+      "수면무호흡증 증상과 단순 코골이의 차이, 자가 점검 신호와 위험군, 수면다원검사 진단과 양압기·체중·자세 등 관리법을 과장 없이 정리했습니다.",
+    category: "disease",
+    date: "2026-12-28",
+    url: "/posts/sleep-apnea-symptoms.html",
+    image: "",
+  },
+  {
     id: "diet-muscle-loss-prevention",
     title: "다이어트 근손실 막는 법, 지방만 빼려면 (단백질·근력운동·감량 속도)",
     summary:
