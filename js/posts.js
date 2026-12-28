@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "diet-muscle-loss-prevention",
+    title: "다이어트 근손실 막는 법, 지방만 빼려면 (단백질·근력운동·감량 속도)",
+    summary:
+      "다이어트하면 왜 근육까지 빠지는지, 근손실을 줄이는 세 가지(감량 속도·단백질·근력운동)와 근손실 신호·주의할 점을 과장 없이 정리했습니다.",
+    category: "diet",
+    date: "2026-12-28",
+    url: "/posts/diet-muscle-loss-prevention.html",
+    image: "",
+  },
+  {
     id: "jump-rope-guide",
     title: "줄넘기 효과와 초보 시작법, 무릎 부담 줄이기 (칼로리·단계·신발)",
     summary:
