@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "oyster-benefits",
+    title: "굴 효능과 먹을 때 주의, 생굴 안전하게 (아연·타우린·노로바이러스)",
+    summary:
+      "굴 효능과 영양(아연·타우린·철분)의 근거 수준, 생굴 노로바이러스 위험과 익혀 먹는 안전 수칙, 제철·고르기·아연 상한 등 먹는 양을 과장 없이 정리했습니다.",
+    category: "food",
+    date: "2026-12-28",
+    url: "/posts/oyster-benefits.html",
+    image: "",
+  },
+  {
     id: "sleep-apnea-symptoms",
     title: "수면무호흡증 증상과 코골이 차이, 자가 점검·진단 (주간졸림·수면다원검사·양압기)",
     summary:
