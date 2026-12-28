@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "jump-rope-guide",
+    title: "줄넘기 효과와 초보 시작법, 무릎 부담 줄이기 (칼로리·단계·신발)",
+    summary:
+      "줄넘기 효과(전신 유산소·짧고 효율적)와 칼로리, 무릎이 받는 충격과 바닥·신발·자세 주의, 줄 길이·낮은 점프·짧게 나눠 하는 초보 시작법을 과장 없이 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-28",
+    url: "/posts/jump-rope-guide.html",
+    image: "",
+  },
+  {
     id: "lutein-benefits",
     title: "루테인 효능과 식약처 인정 범위, 고를 때 주의 (황반색소·흡연자·근거)",
     summary:
