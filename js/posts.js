@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "lutein-benefits",
+    title: "루테인 효능과 식약처 인정 범위, 고를 때 주의 (황반색소·흡연자·근거)",
+    summary:
+      "루테인 효능과 식약처가 인정한 기능성(황반색소밀도 유지), 황반변성 효과의 근거 논쟁, 하루 섭취량과 흡연자·과다 복용 주의, 고를 때 확인할 점을 과장 없이 정리했습니다.",
+    category: "info",
+    date: "2026-12-28",
+    url: "/posts/lutein-benefits.html",
+    image: "",
+  },
+  {
     id: "gum-disease",
     title: "잇몸병 증상과 치은염 차이, 생활 관리 (잇몸 출혈·치석·스케일링)",
     summary:
