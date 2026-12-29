@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "cardio-strength-order",
+    title: "유산소·근력 운동 순서, 뭐 먼저 할까 (목표별·같은 날·근손실)",
+    summary:
+      "유산소와 근력 운동 순서를 목표별(다이어트·근비대·지구력)로 정리하고, 근거가 엇갈리는 점과 같은 날 할 때 현실적인 팁을 과장 없이 소개합니다.",
+    category: "exercise",
+    date: "2026-12-29",
+    url: "/posts/cardio-strength-order.html",
+    image: "",
+  },
+  {
     id: "red-ginseng-benefits",
     title: "홍삼 효능과 식약처 인정 기능성, 먹을 때 주의 (면역·피로·혈행·복용법)",
     summary:
