@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "red-ginseng-benefits",
+    title: "홍삼 효능과 식약처 인정 기능성, 먹을 때 주의 (면역·피로·혈행·복용법)",
+    summary:
+      "홍삼 효능과 식약처가 인정한 기능성(면역력·피로·혈행·기억력·항산화 등), 근거 수준과 제품 고르는 법, 혈압약·항응고제·위장질환 등 먹을 때 주의할 점을 과장 없이 정리했습니다.",
+    category: "info",
+    date: "2026-12-29",
+    url: "/posts/red-ginseng-benefits.html",
+    image: "",
+  },
+  {
     id: "rice-bugs-storage",
     title: "쌀벌레 생기는 이유와 없애는 법, 쌀 보관법 (냉장·밀폐·마늘)",
     summary:
