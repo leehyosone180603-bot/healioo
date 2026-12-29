@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "rice-bugs-storage",
+    title: "쌀벌레 생기는 이유와 없애는 법, 쌀 보관법 (냉장·밀폐·마늘)",
+    summary:
+      "쌀벌레가 생기는 이유(섞인 알·온도습도)와 냉동·선별로 없애는 법, 먹어도 되는지, 밀폐·냉장 등 쌀 보관법과 마늘 예방의 한계를 과장 없이 정리했습니다.",
+    category: "life",
+    date: "2026-12-29",
+    url: "/posts/rice-bugs-storage.html",
+    image: "",
+  },
+  {
     id: "oyster-benefits",
     title: "굴 효능과 먹을 때 주의, 생굴 안전하게 (아연·타우린·노로바이러스)",
     summary:
