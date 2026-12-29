@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "eating-speed-diet",
+    title: "식사 속도와 다이어트, 천천히 먹으면 덜 먹을까 (포만감·과식·씹기)",
+    summary:
+      "식사 속도가 과식·체중과 관련되는 이유, 천천히 먹으면 덜 먹는지에 대한 엇갈리는 근거, 20번 씹기·수저 내려놓기 등 천천히 먹는 현실적 방법과 한계를 과장 없이 정리했습니다.",
+    category: "diet",
+    date: "2026-12-29",
+    url: "/posts/eating-speed-diet.html",
+    image: "",
+  },
+  {
     id: "cardio-strength-order",
     title: "유산소·근력 운동 순서, 뭐 먼저 할까 (목표별·같은 날·근손실)",
     summary:
