@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "hyperthyroidism-symptoms",
+    title: "갑상선기능항진증 증상과 원인, 저하증과 차이 (체중 감소·두근거림·그레이브스병)",
+    summary:
+      "갑상선기능항진증 증상(체중 감소·두근거림·더위 민감 등)과 원인(그레이브스병), 갑상선저하증과의 차이, 혈액검사 진단과 치료·응급 신호를 과장 없이 정리했습니다.",
+    category: "disease",
+    date: "2026-12-29",
+    url: "/posts/hyperthyroidism-symptoms.html",
+    image: "",
+  },
+  {
     id: "eating-speed-diet",
     title: "식사 속도와 다이어트, 천천히 먹으면 덜 먹을까 (포만감·과식·씹기)",
     summary:
