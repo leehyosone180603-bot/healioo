@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "skipping-breakfast-weight-gain",
+    title: "아침 안 먹으면 살쪄요? 결식과 다이어트, 연구로 본 진실 (대사·폭식·총칼로리)",
+    summary:
+      "아침을 거르면 살찐다는 말의 근거가 되는 관찰 연구와 그 한계, 보상 폭식·생활습관의 영향, 다이어트 때 아침을 먹을지 판단하는 기준을 과장 없이 정리했습니다.",
+    category: "diet",
+    date: "2026-12-30",
+    url: "/posts/skipping-breakfast-weight-gain.html",
+    image: "",
+  },
+  {
     id: "morning-stretch-routine",
     title: "아침 스트레칭 루틴, 기상 후 5분 전신 동작 (뻣뻣함·반동 주의)",
     summary:
