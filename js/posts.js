@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "morning-stretch-routine",
+    title: "아침 스트레칭 루틴, 기상 후 5분 전신 동작 (뻣뻣함·반동 주의)",
+    summary:
+      "기상 직후 굳은 몸을 무리 없이 푸는 아침 스트레칭 5가지 순서와 유지 시간·호흡, 반동 금지 같은 주의점을 과장 없이 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-30",
+    url: "/posts/morning-stretch-routine.html",
+    image: "",
+  },
+  {
     id: "vitamin-b-guide",
     title: "비타민B 효능과 B군 종류·결핍 증상, 고르는 법 (소변색·과다 주의)",
     summary:
