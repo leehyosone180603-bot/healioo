@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "mackerel-benefits",
+    title: "고등어 효능과 고르는 법·보관·굽는 법 (오메가3·단백질·자반 나트륨)",
+    summary:
+      "오메가3·단백질이 풍부한 고등어의 영양과 효능, 연어와의 차이, 신선한 것 고르는 법과 보관 기간, 비린내 덜한 굽기와 자반 나트륨 주의를 과장 없이 정리했습니다.",
+    category: "food",
+    date: "2026-12-30",
+    url: "/posts/mackerel-benefits.html",
+    image: "",
+  },
+  {
     id: "skipping-breakfast-weight-gain",
     title: "아침 안 먹으면 살쪄요? 결식과 다이어트, 연구로 본 진실 (대사·폭식·총칼로리)",
     summary:
