@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "vitamin-b-guide",
+    title: "비타민B 효능과 B군 종류·결핍 증상, 고르는 법 (소변색·과다 주의)",
+    summary:
+      "비타민B(B군) 8가지 종류와 효능, 결핍 증상과 채식·임신 등 챙겨야 할 사람, 고르는 법·복용 시간과 B6 과다 주의·소변 노랑 현상을 과장 없이 정리했습니다.",
+    category: "info",
+    date: "2026-12-30",
+    url: "/posts/vitamin-b-guide.html",
+    image: "",
+  },
+  {
     id: "pear-benefits",
     title: "배 효능과 먹을 때 주의, 기침·변비 민간요법은? (수분·식이섬유·보관)",
     summary:
