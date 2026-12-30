@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "pear-benefits",
+    title: "배 효능과 먹을 때 주의, 기침·변비 민간요법은? (수분·식이섬유·보관)",
+    summary:
+      "배 효능과 영양(수분·식이섬유·칼륨), 기침·변비에 좋다는 말의 근거 수준, 냉장 보관법과 당뇨 시 먹는 양·껍질째 먹기 등 실용 정보를 과장 없이 정리했습니다.",
+    category: "food",
+    date: "2026-12-30",
+    url: "/posts/pear-benefits.html",
+    image: "",
+  },
+  {
     id: "hyperthyroidism-symptoms",
     title: "갑상선기능항진증 증상과 원인, 저하증과 차이 (체중 감소·두근거림·그레이브스병)",
     summary:
