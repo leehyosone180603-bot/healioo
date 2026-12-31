@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "supplement-timing",
+    title: "영양제 먹는 시간과 같이 먹으면 안 되는 조합 (지용성·철분·칼슘·유산균)",
+    summary:
+      "지용성·수용성 비타민의 먹는 시간 차이와 철분·칼슘 등 같이 먹으면 아쉬운 조합, 아침·저녁 현실적인 배치 예시를 과장 없이 정리했습니다.",
+    category: "info",
+    date: "2026-12-31",
+    url: "/posts/supplement-timing.html",
+    image: "",
+  },
+  {
     id: "mackerel-benefits",
     title: "고등어 효능과 고르는 법·보관·굽는 법 (오메가3·단백질·자반 나트륨)",
     summary:
