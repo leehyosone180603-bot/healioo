@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "how-to-weigh-diet",
+    title: "체중 재는 법, 매일 재야 할까 언제가 정확할까 (변동·눈바디·주간 평균)",
+    summary:
+      "체중을 재는 정확한 시간과 하루 변동의 이유, 매일 vs 주 1회 측정과 7일 평균·눈바디 병행 등 숫자에 덜 휘둘리는 법을 과장 없이 정리했습니다.",
+    category: "diet",
+    date: "2026-12-31",
+    url: "/posts/how-to-weigh-diet.html",
+    image: "",
+  },
+  {
     id: "calf-raise-exercise",
     title: "종아리 운동, 뒤꿈치 들기(카프레이즈) 효과와 바른 자세 (혈액순환·오래 서는 사람)",
     summary:
