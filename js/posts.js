@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "calf-raise-exercise",
+    title: "종아리 운동, 뒤꿈치 들기(카프레이즈) 효과와 바른 자세 (혈액순환·오래 서는 사람)",
+    summary:
+      "종아리 근육을 강화하는 카프레이즈의 효과와 반동 없이 천천히 하는 바른 자세, 횟수보다 가동범위 중심의 강도, 아킬레스·발목 통증 등 주의점을 과장 없이 정리했습니다.",
+    category: "exercise",
+    date: "2026-12-31",
+    url: "/posts/calf-raise-exercise.html",
+    image: "",
+  },
+  {
     id: "canker-sore-causes",
     title: "구내염 원인과 관리법, 자주 생기면 점검할 것 (아프타성·스트레스·영양)",
     summary:
