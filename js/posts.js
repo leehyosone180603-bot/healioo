@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "canker-sore-causes",
+    title: "구내염 원인과 관리법, 자주 생기면 점검할 것 (아프타성·스트레스·영양)",
+    summary:
+      "아프타성 구내염의 특징과 흔한 원인, 집에서 덜 아프게 넘기는 관리법, 2주 이상·반복 등 병원에 가야 할 경고 신호를 과장 없이 정리했습니다.",
+    category: "disease",
+    date: "2026-12-31",
+    url: "/posts/canker-sore-causes.html",
+    image: "",
+  },
+  {
     id: "toilet-cleaning",
     title: "변기 청소 방법과 누런 물때·냄새 없애는 법 (세정제·식초·락스 주의)",
     summary:
