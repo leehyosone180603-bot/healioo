@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "toilet-cleaning",
+    title: "변기 청소 방법과 누런 물때·냄새 없애는 법 (세정제·식초·락스 주의)",
+    summary:
+      "변기 청소 기본 순서와 누런 물때 녹이는 법, 냄새 잡기, 락스와 산성 세정제를 섞으면 안 되는 안전 주의를 과장 없이 정리했습니다.",
+    category: "life",
+    date: "2026-12-31",
+    url: "/posts/toilet-cleaning.html",
+    image: "",
+  },
+  {
     id: "supplement-timing",
     title: "영양제 먹는 시간과 같이 먹으면 안 되는 조합 (지용성·철분·칼슘·유산균)",
     summary:
