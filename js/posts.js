@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "miyeok-seaweed-benefits",
+    title: "미역 효능과 불리는 법·보관, 미역국 팁 (요오드·칼슘·갑상선 주의)",
+    summary:
+      "미역의 영양과 건미역 불리는 법·양 조절, 건미역·생미역 보관, 요오드·갑상선 주의점과 미역국 요령을 과장 없이 정리했습니다.",
+    category: "food",
+    date: "2027-01-01",
+    url: "/posts/miyeok-seaweed-benefits.html",
+    image: "",
+  },
+  {
     id: "cutting-board-hygiene",
     title: "도마 위생 관리법, 세척·소독과 교차오염 막기 (나무·플라스틱·교체 신호)",
     summary:
