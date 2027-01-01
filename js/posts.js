@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "cutting-board-hygiene",
+    title: "도마 위생 관리법, 세척·소독과 교차오염 막기 (나무·플라스틱·교체 신호)",
+    summary:
+      "교차오염을 막는 도마 분리 사용과 세척·소독법, 나무·플라스틱 차이, 깊은 칼자국 등 교체 신호를 과장 없이 정리했습니다.",
+    category: "life",
+    date: "2027-01-01",
+    url: "/posts/cutting-board-hygiene.html",
+    image: "",
+  },
+  {
     id: "how-to-weigh-diet",
     title: "체중 재는 법, 매일 재야 할까 언제가 정확할까 (변동·눈바디·주간 평균)",
     summary:
