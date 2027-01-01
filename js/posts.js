@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "dumbbell-workout-beginner",
+    title: "덤벨 운동 초보 가이드, 집에서 기본 동작과 무게 고르기 (아령·자세·부상 주의)",
+    summary:
+      "덤벨 운동 초보를 위한 무게 고르는 기준과 부위별 차이, 기본 동작, 횟수·빈도, 안전 수칙을 과장 없이 정리했습니다.",
+    category: "exercise",
+    date: "2027-01-01",
+    url: "/posts/dumbbell-workout-beginner.html",
+    image: "",
+  },
+  {
     id: "allergic-rhinitis",
     title: "알레르기 비염 증상과 감기와 차이, 생활 관리 (재채기·맑은 콧물·회피·코세척)",
     summary:
