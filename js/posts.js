@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "ear-cleaning-earwax",
+    title: "귀 청소, 귀지 꼭 파야 할까 — 면봉 주의와 안전한 관리 (자연 배출·병원)",
+    summary:
+      "귀지의 보호 역할과 자정 능력, 면봉의 위험, 바깥만 닦는 안전한 관리, 당뇨·고령자 주의와 이비인후과 진료 신호를 과장 없이 정리했습니다.",
+    category: "info",
+    date: "2027-01-01",
+    url: "/posts/ear-cleaning-earwax.html",
+    image: "",
+  },
+  {
     id: "miyeok-seaweed-benefits",
     title: "미역 효능과 불리는 법·보관, 미역국 팁 (요오드·칼슘·갑상선 주의)",
     summary:
