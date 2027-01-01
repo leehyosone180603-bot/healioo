@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "allergic-rhinitis",
+    title: "알레르기 비염 증상과 감기와 차이, 생활 관리 (재채기·맑은 콧물·회피·코세척)",
+    summary:
+      "알레르기 비염의 원인과 감기와 차이, 3대 증상, 회피·코 세척 등 생활 관리, 치료와 병원에 갈 때를 과장 없이 정리했습니다.",
+    category: "disease",
+    date: "2027-01-01",
+    url: "/posts/allergic-rhinitis.html",
+    image: "",
+  },
+  {
     id: "ear-cleaning-earwax",
     title: "귀 청소, 귀지 꼭 파야 할까 — 면봉 주의와 안전한 관리 (자연 배출·병원)",
     summary:
