@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "dish-sponge-hygiene",
+    title: "수세미 위생과 교체 주기, 세균 줄이는 관리법 (삶기·전자레인지·건조 주의)",
+    summary:
+      "늘 젖어 세균이 잘 느는 수세미의 교체 시기와 삶기·전자레인지 소독법, 마른 채 가열 금지 등 주의점, 건조·분리 사용을 과장 없이 정리했습니다.",
+    category: "life",
+    date: "2027-01-02",
+    url: "/posts/dish-sponge-hygiene.html",
+    image: "",
+  },
+  {
     id: "body-fat-percentage",
     title: "체지방률이란? 정상 범위와 낮추는 법, 인바디 측정 주의 (체중과 차이·오차·추세)",
     summary:
