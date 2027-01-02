@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "kiwi-benefits",
+    title: "키위 효능과 그린·골드 차이, 고르는 법·후숙 보관 (비타민C·식이섬유·하루 적정량)",
+    summary:
+      "그린·골드키위 차이와 영양, 후숙 과일 키위 고르는 법과 실온·냉장 보관, 하루 적정량과 주의점을 과장 없이 정리했습니다.",
+    category: "food",
+    date: "2027-01-02",
+    url: "/posts/kiwi-benefits.html",
+    image: "",
+  },
+  {
     id: "urticaria-hives",
     title: "두드러기 원인과 증상, 급성·만성 차이와 진정시키는 법 (혈관부종·병원 기준)",
     summary:
