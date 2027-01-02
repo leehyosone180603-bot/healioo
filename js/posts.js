@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "urticaria-hives",
+    title: "두드러기 원인과 증상, 급성·만성 차이와 진정시키는 법 (혈관부종·병원 기준)",
+    summary:
+      "두드러기의 증상과 다양한 원인, 6주 기준 급성·만성 차이, 항히스타민제·회피 등 관리, 호흡곤란 등 응급 신호를 과장 없이 정리했습니다.",
+    category: "disease",
+    date: "2027-01-02",
+    url: "/posts/urticaria-hives.html",
+    image: "",
+  },
+  {
     id: "dish-sponge-hygiene",
     title: "수세미 위생과 교체 주기, 세균 줄이는 관리법 (삶기·전자레인지·건조 주의)",
     summary:
