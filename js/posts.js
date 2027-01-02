@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "body-fat-percentage",
+    title: "체지방률이란? 정상 범위와 낮추는 법, 인바디 측정 주의 (체중과 차이·오차·추세)",
+    summary:
+      "체지방률의 의미와 체중·BMI 차이, 자료마다 다른 정상 범위, 인바디 오차와 제대로 재는 조건, 낮추는 법을 과장 없이 정리했습니다.",
+    category: "diet",
+    date: "2027-01-02",
+    url: "/posts/body-fat-percentage.html",
+    image: "",
+  },
+  {
     id: "dumbbell-workout-beginner",
     title: "덤벨 운동 초보 가이드, 집에서 기본 동작과 무게 고르기 (아령·자세·부상 주의)",
     summary:
